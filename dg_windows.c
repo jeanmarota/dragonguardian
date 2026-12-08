@@ -14,58 +14,58 @@
 #define VERDE "\x1b[32m"
 
 /*
-Sumário:
-1- Informações do jogo - 39
+SumÃ¡rio:
+1- InformaÃ§Ãµes do jogo - 39
 2- Skip de dialogo - 88
-3- Ficha do Dragão (Escopo de Struct) - 96
-4- Ficha da Guardiã (Escopo de Struct) - 113
-5- Ficha do Dragão (Estado Atual) - 122
-6- Ficha da Guardiã (Estado Atual) - 143
-7- Missão Atual - 153
+3- Ficha do DragÃ£o (Escopo de Struct) - 96
+4- Ficha da GuardiÃ£ (Escopo de Struct) - 113
+5- Ficha do DragÃ£o (Estado Atual) - 122
+6- Ficha da GuardiÃ£ (Estado Atual) - 143
+7- MissÃ£o Atual - 153
 8- Menu de Itens - 189
-9- Chefão: Guardião Caveira (Missão III) - 276
+9- ChefÃ£o: GuardiÃ£o Caveira (MissÃ£o III) - 276
 10- Recompensa - 976
 11- Combate - 1038
-12- Masmorras (Missão II) - 1919
+12- Masmorras (MissÃ£o II) - 1919
 13- Salvamento de arquivo - 1970
 14- Carregamento de arquivo - 2013
 15- Final do dia - 2067
-16- Localização e Mapa - 2177
+16- LocalizaÃ§Ã£o e Mapa - 2177
 17- Desenvolvimento do Jogo - 2388
-18- Introdução - 2667
+18- IntroduÃ§Ã£o - 2667
 19- Menu Inicial - 2733
 20- Main - 2789
 
-1- Informações do Jogo
+1- InformaÃ§Ãµes do Jogo
 
-~> Habilidades da Guardiã <~
+~> Habilidades da GuardiÃ£ <~
 
-1- Golpes rápidos com a Espada: Causa 5 de dano. Ganha 3 de velocidade no momento do ataque.
+1- Golpes rÃ¡pidos com a Espada: Causa 5 de dano. Ganha 3 de velocidade no momento do ataque.
 2- Golpes lentos com o Machado: Causa 10 de dano em todos os inimigos. Perde 3 de velocidade no momento do ataque.
-3- Disparos distantes com o Arco e Flecha: Causa 5 de dano a inimigos terrestres e 10 de dano em inimigos aéreos. Exige flechas.
+3- Disparos distantes com o Arco e Flecha: Causa 5 de dano a inimigos terrestres e 10 de dano em inimigos aÃ©reos. Exige flechas.
 4- Defender-se com o Escudo: Defende metade do dano de todos os inimigos.
 	
-~> Habilidades do Dragão <~
+~> Habilidades do DragÃ£o <~
 
 1- Bola de fogo: Causa 5 de dano. 60% de chance do alvo ficar queimado. Queimado: Perde 3 de vida por rodada.
-2- Descarga elétrica: Causa 5 de dano e tem 40% de chance de paralisia. Paralisia: Alvo perde o turno.
-3- Terremoto: Alvos terrestres recebem 10 de dano. Alvos voadores não recebem dano. Existe 50% de chance de dobrar o dano. 
+2- Descarga elÃ©trica: Causa 5 de dano e tem 40% de chance de paralisia. Paralisia: Alvo perde o turno.
+3- Terremoto: Alvos terrestres recebem 10 de dano. Alvos voadores nÃ£o recebem dano. Existe 50% de chance de dobrar o dano. 
 4- Raio de Gelo: Congela o alvo por 1 rodada. Congelar: Alvo perde o turno.
 
-~> Itens da Guardiã <~
+~> Itens da GuardiÃ£ <~
 
-1- Poções de Cura (Guardiã): Cura a vida da guardiã em 10;
-2- Poções de Cura (Dragão): Cura a vida do dragão em 5 se for ovo, 10 se for filhote ou adulto;
-3- Bezerro: Usado para alimentar o Dragão (Encontrado na planicie do sol nascente);
-4- Fragmento Mágico: Item de missão;
-5- Flechas: O arco precisa dessa munição para ser usado (Não ocupa espaço no inventário) (Encontrado na Baía dos Ossos).
+1- PoÃ§Ãµes de Cura (GuardiÃ£): Cura a vida da guardiÃ£ em 10;
+2- PoÃ§Ãµes de Cura (DragÃ£o): Cura a vida do dragÃ£o em 5 se for ovo, 10 se for filhote ou adulto;
+3- Bezerro: Usado para alimentar o DragÃ£o (Encontrado na planicie do sol nascente);
+4- Fragmento MÃ¡gico: Item de missÃ£o;
+5- Flechas: O arco precisa dessa muniÃ§Ã£o para ser usado (NÃ£o ocupa espaÃ§o no inventÃ¡rio) (Encontrado na BaÃ­a dos Ossos).
 
 ~> Lista de Lugares <~
 
-Planície do Sol Nascente - Recompensa: Bezerro
-Montanhas Traiçoeiras - Recompensa: Poção (Guardiã)
-Lagoa Sombria - Recompensa: Poção (Dragão)
-Baía dos Ossos - Recompensa: 3 Flechas
+PlanÃ­cie do Sol Nascente - Recompensa: Bezerro
+Montanhas TraiÃ§oeiras - Recompensa: PoÃ§Ã£o (GuardiÃ£)
+Lagoa Sombria - Recompensa: PoÃ§Ã£o (DragÃ£o)
+BaÃ­a dos Ossos - Recompensa: 3 Flechas
 */
 
 // ~> Lista de Inimigos <~
@@ -80,12 +80,12 @@ Vida: 30
 Harpia
 Vida: 15
 
-Gárgula
+GÃ¡rgula
 Vida: 20
 
 */
 
-//2 - Skip de diálogo
+//2 - Skip de diÃ¡logo
 void skip() 
 {
 	printf(AMARELO "\n\n\n\nPressione [ENTER] para continuar...\n" RESET);
@@ -93,36 +93,36 @@ void skip()
     system("cls");
 }
 
-//3 - Ficha do Dragão (Escopo de Struct)
+//3 - Ficha do DragÃ£o (Escopo de Struct)
 struct Dragon 
 {
-	char *nome; //Nome do dragão
+	char *nome; //Nome do dragÃ£o
 	char local[27]; //Local atual
 	int local_codigo; //Codigo do local
-	int missao; //Missão atual
-	int item_missao[5]; //Item de missão
+	int missao; //MissÃ£o atual
+	int item_missao[5]; //Item de missÃ£o
 	int dia; //Dia atual
 	int vida; //Ao chegar a zero, Game Over
 	int vida_max; //Valor maximo da vida
 	int afinidade; //Fiel (Igual a 3), Rebelde (Menor que 3) (30% de chance de desobedecer), Maligno (Menor que 0) (50% de chance de desobedecer e te atacar)
-	//Condições do filhote 
-	int saciez; //Comeu 3 bezerros no dia (+1) ou não (-1) (Necessário ser maior ou igual a 3)
-	int integridade_filhote; //Acabou o dia com vida igual ou menor a 50% (-1) ou não (+1) (Necessário ser maior ou igual a 3)
+	//CondiÃ§Ãµes do filhote 
+	int saciez; //Comeu 3 bezerros no dia (+1) ou nÃ£o (-1) (NecessÃ¡rio ser maior ou igual a 3)
+	int integridade_filhote; //Acabou o dia com vida igual ou menor a 50% (-1) ou nÃ£o (+1) (NecessÃ¡rio ser maior ou igual a 3)
 };
 
-//4 - Ficha da Guardiã (Escopo de Struct)
+//4 - Ficha da GuardiÃ£ (Escopo de Struct)
 struct Guardian 
 {
 	int vida; //Ao chegar a zero, Game Over
 	int vida_max; //Valor maximo da vida
 	int flechas; //Quantidade de flechas restantes
-	int mochila[10]; //Onde serão guardados os itens
+	int mochila[10]; //Onde serÃ£o guardados os itens
 };
 
-//5- Ficha do Dragão (Estado Atual)
+//5- Ficha do DragÃ£o (Estado Atual)
 void estado_dragon(struct Dragon *dg)
 {
-	printf(MAGENTA "\n|==========| ESTADO DO DRAGÃO |==========|\n\n" RESET);
+	printf(MAGENTA "\n|==========| ESTADO DO DRAGÃƒO |==========|\n\n" RESET);
 	printf(MAGENTA  "Nome: " RESET "%s\n", dg->nome); 
 	printf(MAGENTA "Vida: " RESET "%d/%d\n", dg->vida, dg->vida_max); 
 	printf(MAGENTA "Afinidade: " RESET "%d", dg->afinidade); 
@@ -140,47 +140,47 @@ void estado_dragon(struct Dragon *dg)
 	skip();
 }
 
-//6- Ficha da Guardiã (Estado Atual)
+//6- Ficha da GuardiÃ£ (Estado Atual)
 void estado_guardian(struct Guardian *gd)
 {
 	system("cls");
-	printf(MAGENTA "\n|==========| ESTADO DA GUARDIÃ |==========|\n\n" RESET);
+	printf(MAGENTA "\n|==========| ESTADO DA GUARDIÃƒ |==========|\n\n" RESET);
 	printf(MAGENTA "Vida:" RESET "%d/%d\n", gd->vida,gd->vida_max); 
 	printf(MAGENTA "Flechas:" RESET "%d\n\n", gd->flechas); 
 	skip();
 }
 
-//7- Missão atual
+//7- MissÃ£o atual
 void missao(struct Dragon *dg)
 {
 	switch(dg->missao)
 	{
 		case 1:
 			system("cls");
-			printf(CIANO "[~] MISSÃO I - Achar a estrela cadente [~]\n\n" RESET);
-			printf(MAGENTA "[@] Bartira: Posso estar ficando louca... Mas vi uma estrela cadente cair naquelas montanhas... Acho melhor ir lá... Talvez seja uma magia que possa me ajudar. [@]\n\n" RESET);
-			printf(CIANO "[~] Vá até as montanhas traiçoeiras para achar a estrela cadente. [~]\n\n" RESET);
+			printf(CIANO "[~] MISSÃƒO I - Achar a estrela cadente [~]\n\n" RESET);
+			printf(MAGENTA "[@] Bartira: Posso estar ficando louca... Mas vi uma estrela cadente cair naquelas montanhas... Acho melhor ir lÃ¡... Talvez seja uma magia que possa me ajudar. [@]\n\n" RESET);
+			printf(CIANO "[~] VÃ¡ atÃ© as montanhas traiÃ§oeiras para achar a estrela cadente. [~]\n\n" RESET);
 			skip();
 			break;
 		case 2:
 			system("cls");
-			printf(CIANO "[~] MISSÃO II - Coletar os fragmentos mágicos [~]\n\n" RESET);
-			printf(VERMELHO "[@] PARAG: Ainda te acho bastante incompetente... Mas não custa tentar. Vá lá se matar procurando os fragmentos e, se talvez sobreviver, será recompensada com minha preciosíssima informação. [@]\n\n" RESET);
-			printf(CIANO "[~] Coletar os 3 fragmentos mágicos nas localizações especificas. Um está na Planície do Sol Nascente, outro na Lagoa Sombria, e outro na Baía da Caveira. [~]\n\n" RESET);
+			printf(CIANO "[~] MISSÃƒO II - Coletar os fragmentos mÃ¡gicos [~]\n\n" RESET);
+			printf(VERMELHO "[@] PARAG: Ainda te acho bastante incompetente... Mas nÃ£o custa tentar. VÃ¡ lÃ¡ se matar procurando os fragmentos e, se talvez sobreviver, serÃ¡ recompensada com minha preciosÃ­ssima informaÃ§Ã£o. [@]\n\n" RESET);
+			printf(CIANO "[~] Coletar os 3 fragmentos mÃ¡gicos nas localizaÃ§Ãµes especificas. Um estÃ¡ na PlanÃ­cie do Sol Nascente, outro na Lagoa Sombria, e outro na BaÃ­a da Caveira. [~]\n\n" RESET);
 			skip();
 			break;
 		case 21:
 			system("cls");
-			printf(CIANO "[~] MISSÃO II - Dar os fragmentos mágicos a Parag [~]\n\n" RESET);
-			printf(MAGENTA "[@] BARTIRA: Perfeito! Consegui todos os fragmentos, agora preciso voltar para Parag nas montanhas traiçoeiras. [@]\n\n" RESET);
-			printf(CIANO "[~] Dê todos os fragmentos mágicos para Parag. Ele está te esperando nas montanhas traiçoeiras. [~]\n\n" RESET);
+			printf(CIANO "[~] MISSÃƒO II - Dar os fragmentos mÃ¡gicos a Parag [~]\n\n" RESET);
+			printf(MAGENTA "[@] BARTIRA: Perfeito! Consegui todos os fragmentos, agora preciso voltar para Parag nas montanhas traiÃ§oeiras. [@]\n\n" RESET);
+			printf(CIANO "[~] DÃª todos os fragmentos mÃ¡gicos para Parag. Ele estÃ¡ te esperando nas montanhas traiÃ§oeiras. [~]\n\n" RESET);
 			skip();
 			break;
 		case 3:
 			system("cls");
-			printf(CIANO "[~] MISSÃO III - Entrar no Portal do Castelo de Anarok [~]\n\n" RESET);
-			printf(MAGENTA "[@] BARTIRA: Parag e Açu me ajudaram a encontrar o castelo. Sei que %s ainda é novo, mas precisamos agir. [@]\n\n" RESET, dg->nome);
-			printf(CIANO "[~] Aventure-se no desfiladeiro da Baía da Caveira e entre pelo Portal. [~]\n\n" RESET);
+			printf(CIANO "[~] MISSÃƒO III - Entrar no Portal do Castelo de Anarok [~]\n\n" RESET);
+			printf(MAGENTA "[@] BARTIRA: Parag e AÃ§u me ajudaram a encontrar o castelo. Sei que %s ainda Ã© novo, mas precisamos agir. [@]\n\n" RESET, dg->nome);
+			printf(CIANO "[~] Aventure-se no desfiladeiro da BaÃ­a da Caveira e entre pelo Portal. [~]\n\n" RESET);
 			skip();
 			break;
 	}
@@ -194,10 +194,10 @@ void itens(struct Dragon *dg, struct Guardian *gd)
 	for(i=0;i<10;i++)
 	{
 		if(gd->mochila[i] == 0) strcpy(itens[i],"<Vazio>");
-		else if(gd->mochila[i] == 1) strcpy(itens[i],"Poção de Cura (Guardiã)");
-		else if(gd->mochila[i] == 2) strcpy(itens[i],"Poção de Cura (Dragão)");
+		else if(gd->mochila[i] == 1) strcpy(itens[i],"PoÃ§Ã£o de Cura (GuardiÃ£)");
+		else if(gd->mochila[i] == 2) strcpy(itens[i],"PoÃ§Ã£o de Cura (DragÃ£o)");
 		else if(gd->mochila[i] == 3) strcpy(itens[i],"Bezerro");
-		else if(gd->mochila[i] == 4) strcpy(itens[i],"Fragmento Mágico");
+		else if(gd->mochila[i] == 4) strcpy(itens[i],"Fragmento MÃ¡gico");
 	}
 	printf(MAGENTA "Mochila:" RESET "\n\n");
 	printf(MAGENTA"0.  " RESET "%s\n", itens[0]);
@@ -213,50 +213,50 @@ void itens(struct Dragon *dg, struct Guardian *gd)
 	printf(CIANO "\n\n0-9: Usar Itens   ENTER: Voltar");
 	select = getch();
 	num = select - '0';
-	if(strcmp(itens[num],"Poção de Cura (Guardiã)") == 0)
+	if(strcmp(itens[num],"PoÃ§Ã£o de Cura (GuardiÃ£)") == 0)
 	{
 		if(gd->vida <= 20)
 		{
 			gd->vida += 10;
 			system("cls");
-			printf(CIANO "[~] Bartira bebeu a poção e curou 10 de vida! [~]" RESET);
+			printf(CIANO "[~] Bartira bebeu a poÃ§Ã£o e curou 10 de vida! [~]" RESET);
 			skip();
 		}
 		else if(gd->vida > 20 && gd->vida < 30)
 		{
 			gd->vida = 30;
 			system("cls");
-			printf(CIANO "[~] Bartira bebeu a poção e curou 10 de vida! [~]" RESET);
+			printf(CIANO "[~] Bartira bebeu a poÃ§Ã£o e curou 10 de vida! [~]" RESET);
 			skip();
 		}
 		else
 		{
 			system("cls");
-			printf(CIANO "[~] Bartira bebeu a poção... Mas já estava com a vida máxima! [~]" RESET);
+			printf(CIANO "[~] Bartira bebeu a poÃ§Ã£o... Mas jÃ¡ estava com a vida mÃ¡xima! [~]" RESET);
 			skip();
 		}
 		gd->mochila[num] = 0;
 	}
-	else if(strcmp(itens[num],"Poção de Cura (Dragão)") == 0)
+	else if(strcmp(itens[num],"PoÃ§Ã£o de Cura (DragÃ£o)") == 0)
 	{
 		if(dg->vida <= 5)
 		{
 			dg->vida += 5;
 			system("cls");
-			printf(CIANO "[~] %s bebeu a poção e curou 5 de vida! [~]" RESET,dg->nome);
+			printf(CIANO "[~] %s bebeu a poÃ§Ã£o e curou 5 de vida! [~]" RESET,dg->nome);
 			skip();
 		}
 		else if(dg->vida > 5 && dg->vida < 10)
 		{
 			dg->vida = 10;
 			system("cls");
-			printf(CIANO "[~] %s bebeu a poção e curou 5 de vida! [~]" RESET,dg->nome);
+			printf(CIANO "[~] %s bebeu a poÃ§Ã£o e curou 5 de vida! [~]" RESET,dg->nome);
 			skip();
 		}
 		else
 		{
 			system("cls");
-			printf(CIANO "[~] %s bebeu a poção, mas já estava com a vida máxima! [~]" RESET,dg->nome);
+			printf(CIANO "[~] %s bebeu a poÃ§Ã£o, mas jÃ¡ estava com a vida mÃ¡xima! [~]" RESET,dg->nome);
 			skip();
 		}
 		gd->mochila[num] = 0;
@@ -268,12 +268,12 @@ void itens(struct Dragon *dg, struct Guardian *gd)
 	else
 	{
 		system("cls");
-		printf(CIANO "[~] Você não pode usar esse item! [~]" RESET);
+		printf(CIANO "[~] VocÃª nÃ£o pode usar esse item! [~]" RESET);
 		skip();	
 	}	
 }
 
-//9- Chefão: Guardião Caveira (Missão III)
+//9- ChefÃ£o: GuardiÃ£o Caveira (MissÃ£o III)
 void boss(struct Dragon *dg, struct Guardian *gd)
 {
 	srand(time(NULL)); 
@@ -291,16 +291,16 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 	int loop=0;
 	char itens[10][100];
 	
-	//Anúncio da Masmorra
+	//AnÃºncio da Masmorra
 	system("cls");
-	printf(VERMELHO "{#} CHEFÃO - GUARDIÃO CAVEIRA {#}\n\n" RESET);
-	printf(CIANO "{~} GRITOS ESTRIDENTES E ATERRORIZANTES SAEM DO RUGIR DOS OSSOS DO GUARDIÃO CAVEIRA QUANDO VOCÊ SE APROXIMA. {~}\n\n" RESET);
+	printf(VERMELHO "{#} CHEFÃƒO - GUARDIÃƒO CAVEIRA {#}\n\n" RESET);
+	printf(CIANO "{~} GRITOS ESTRIDENTES E ATERRORIZANTES SAEM DO RUGIR DOS OSSOS DO GUARDIÃƒO CAVEIRA QUANDO VOCÃŠ SE APROXIMA. {~}\n\n" RESET);
 	skip();
 	system("cls");
-	printf(VERMELHO "{@} GUARDIÃO CAVEIRA: C O M O   O U S A   S E   A P R O X I M A R   D E   M I M? {@}\n\n" RESET);
+	printf(VERMELHO "{@} GUARDIÃƒO CAVEIRA: C O M O   O U S A   S E   A P R O X I M A R   D E   M I M? {@}\n\n" RESET);
 	skip();
 	system("cls");
-	printf(VERMELHO "{@} GUARDIÃO CAVEIRA: S E U   S A C R I F Í C I O   S E R Á   E M   V Ã O   A S S I M   C O M O   O S   O U T R O S {@}\n\n" RESET);
+	printf(VERMELHO "{@} GUARDIÃƒO CAVEIRA: S E U   S A C R I F Ã C I O   S E R Ã   E M   V Ãƒ O   A S S I M   C O M O   O S   O U T R O S {@}\n\n" RESET);
 	skip();
 	
 	//Struct dos oponentes (Escopo)
@@ -309,9 +309,9 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 		char nome[20];
 		int vida;
 	};
-	struct Oponentes op = {"Guardião Esqueleto",50};
+	struct Oponentes op = {"GuardiÃ£o Esqueleto",50};
 	
-	//Anúncio do confronto
+	//AnÃºncio do confronto
 	system("cls");
 	printf(VERMELHO "[~] %s aparece querendo batalhar! [~]" RESET,op.nome);
 	skip();
@@ -319,7 +319,7 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 	//Batalha
 	while(1)
 	{
-		//Turno da guardiã
+		//Turno da guardiÃ£
 		if(defesa_guardian == 1)
 		{
 			defesa_guardian == 0;
@@ -329,13 +329,13 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 			gd->vida -= 3;
 			perder_vida_guardian--;
 			system("cls");
-			printf(VERMELHO "[~] Bartira perdeu 3 de vida por condição de batalha! [~]" RESET);
+			printf(VERMELHO "[~] Bartira perdeu 3 de vida por condiÃ§Ã£o de batalha! [~]" RESET);
 			skip();	
 		}
 		if(gd->vida <= 0)
 		{
 			system("cls");
-			printf(VERMELHO "[~] Bartira deu seu ultimo suspiro... (Guardiã zerou a vida)\n\n GAME OVER! [~]" RESET);
+			printf(VERMELHO "[~] Bartira deu seu ultimo suspiro... (GuardiÃ£ zerou a vida)\n\n GAME OVER! [~]" RESET);
 			skip();
 			exit(0);
 		}
@@ -343,24 +343,24 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 		{
 			perder_turno_guardian = 0;
 			system("cls");
-			printf(VERMELHO "[~] Bartira é incapaz de jogar seu turno! Passou a vez! [~]" RESET);
+			printf(VERMELHO "[~] Bartira Ã© incapaz de jogar seu turno! Passou a vez! [~]" RESET);
 			skip();	 
 		}
 		else
 		{
-			//Opções de combate da guardiã
+			//OpÃ§Ãµes de combate da guardiÃ£
 			system("cls");
-			printf(CIANO "[~] O que a Guardiã Bartira irá fazer? [~]\n\n" RESET);
-			printf(AMARELO "1. Golpes rápidos com a Espada (5 de dano / +Velocidade)\n");
+			printf(CIANO "[~] O que a GuardiÃ£ Bartira irÃ¡ fazer? [~]\n\n" RESET);
+			printf(AMARELO "1. Golpes rÃ¡pidos com a Espada (5 de dano / +Velocidade)\n");
 			printf("2. Golpes lentos com o Machado (15 de dano / -Velocidade)\n");
 			printf("3. Disparos distantes com Arco e Flecha (x%d) (5 de dano (terrestre) / 10 de dano (voador)\n",gd->flechas);
 			printf("4. Defender-se com o Escudo (Defende metade do dano)\n");
 			printf("5. Usar item\n"RESET);	
-			printf(MAGENTA "\n\n\n\nVIDA (GUARDIÃ): %d/%d\tVIDA (DRAGÃO): %d/%d\tVIDA(INIMIGO): %d\tFLECHAS: %d\n\n" RESET,gd->vida,gd->vida_max,dg->vida,dg->vida_max,op.vida,gd->flechas);	
+			printf(MAGENTA "\n\n\n\nVIDA (GUARDIÃƒ): %d/%d\tVIDA (DRAGÃƒO): %d/%d\tVIDA(INIMIGO): %d\tFLECHAS: %d\n\n" RESET,gd->vida,gd->vida_max,dg->vida,dg->vida_max,op.vida,gd->flechas);	
 			select = getch();
 			switch(select)
 			{
-				case '1': //1. Golpes rápidos com a Espada
+				case '1': //1. Golpes rÃ¡pidos com a Espada
 					velocidade_guardian = rand() % 10 + 3;
 					velocidade_oponente = rand() % 10;
 					if(velocidade_guardian > velocidade_oponente)
@@ -384,7 +384,7 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 					else
 					{
 						system("cls");
-						printf("[~] Você errou o ataque! [~]");
+						printf("[~] VocÃª errou o ataque! [~]");
 						skip();
 					}
 					break;
@@ -412,7 +412,7 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 					else
 					{
 						system("cls");
-						printf("Você errou o ataque!");
+						printf("VocÃª errou o ataque!");
 						skip();
 					}
 					break;
@@ -444,31 +444,31 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 						else
 						{
 							system("cls");
-							printf("Você errou a flecha!");
+							printf("VocÃª errou a flecha!");
 							skip();
 						}
 					}
 					else
 					{
 						system("cls");
-						printf("Ao procurar na aljava, Bartira descobriu que não tem mais flechas! Perdeu o turno!");
+						printf("Ao procurar na aljava, Bartira descobriu que nÃ£o tem mais flechas! Perdeu o turno!");
 						skip();
 					}
 					break;
 				case '4':
 					defesa_guardian = 1;
 					system("cls");
-					printf("Você está em guarda!");
+					printf("VocÃª estÃ¡ em guarda!");
 					skip();
 					break;
 				case '5':
 					for(i=0;i<10;i++)
 					{
 						if(gd->mochila[i] == 0) strcpy(itens[i],"<Vazio>");
-						else if(gd->mochila[i] == 1) strcpy(itens[i],"Poção de Cura (Guardiã)");
-						else if(gd->mochila[i] == 2) strcpy(itens[i],"Poção de Cura (Dragão)");
+						else if(gd->mochila[i] == 1) strcpy(itens[i],"PoÃ§Ã£o de Cura (GuardiÃ£)");
+						else if(gd->mochila[i] == 2) strcpy(itens[i],"PoÃ§Ã£o de Cura (DragÃ£o)");
 						else if(gd->mochila[i] == 3) strcpy(itens[i],"Bezerro");
-						else if(gd->mochila[i] == 4) strcpy(itens[i],"Fragmento Mágico");
+						else if(gd->mochila[i] == 4) strcpy(itens[i],"Fragmento MÃ¡gico");
 					}
 					system("cls");
 					printf(MAGENTA "\n|==========| MOCHILA |==========|\n\n" RESET);
@@ -484,50 +484,50 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 					printf(MAGENTA"9.  " RESET "%s\n", itens[9]);
 					select = getch();
 					num = select - '0';
-					if(strcmp(itens[num],"Poção de Cura (Guardiã)") == 0)
+					if(strcmp(itens[num],"PoÃ§Ã£o de Cura (GuardiÃ£)") == 0)
 					{
 						if(gd->vida <= 20)
 						{
 							gd->vida += 10;
 							system("cls");
-							printf(CIANO "[~] Bartira bebeu a poção e curou 10 de vida! [~]" RESET);
+							printf(CIANO "[~] Bartira bebeu a poÃ§Ã£o e curou 10 de vida! [~]" RESET);
 							skip();
 						}
 						else if(gd->vida > 20 && gd->vida < 30)
 						{
 							gd->vida = 30;
 							system("cls");
-							printf(CIANO "[~] Bartira bebeu a poção e curou 10 de vida! [~]" RESET);
+							printf(CIANO "[~] Bartira bebeu a poÃ§Ã£o e curou 10 de vida! [~]" RESET);
 							skip();
 						}
 						else
 						{
 							system("cls");
-							printf(CIANO "[~] Bartira bebeu a poção... Mas já estava com a vida máxima! [~]" RESET);
+							printf(CIANO "[~] Bartira bebeu a poÃ§Ã£o... Mas jÃ¡ estava com a vida mÃ¡xima! [~]" RESET);
 							skip();
 						}
 						gd->mochila[num] = 0;
 					}
-					else if(strcmp(itens[num],"Poção de Cura (Dragão)") == 0)
+					else if(strcmp(itens[num],"PoÃ§Ã£o de Cura (DragÃ£o)") == 0)
 					{
 						if(dg->vida <= 5)
 						{
 							dg->vida += 5;
 							system("cls");
-							printf(CIANO "[~] %s bebeu a poção e curou 5 de vida! [~]" RESET,dg->nome);
+							printf(CIANO "[~] %s bebeu a poÃ§Ã£o e curou 5 de vida! [~]" RESET,dg->nome);
 							skip();
 						}
 						else if(dg->vida > 5 && dg->vida < 10)
 						{
 							dg->vida = 10;
 							system("cls");
-							printf(CIANO "[~] %s bebeu a poção e curou 5 de vida! [~]" RESET,dg->nome);
+							printf(CIANO "[~] %s bebeu a poÃ§Ã£o e curou 5 de vida! [~]" RESET,dg->nome);
 							skip();
 						}
 						else
 						{
 							system("cls");
-							printf(CIANO "[~] %s bebeu a poção, mas já estava com a vida máxima! [~]" RESET,dg->nome);
+							printf(CIANO "[~] %s bebeu a poÃ§Ã£o, mas jÃ¡ estava com a vida mÃ¡xima! [~]" RESET,dg->nome);
 							skip();
 						}
 						gd->mochila[num] = 0;
@@ -535,33 +535,33 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 					else
 					{
 						system("cls");
-						printf(CIANO "[~] Você não pode usar isso agora! [~]" RESET);
+						printf(CIANO "[~] VocÃª nÃ£o pode usar isso agora! [~]" RESET);
 						skip();
-						printf(CIANO "[~] Desperdiçou seu tempo procurando algo inútil para agora... Perdeu seu turno! [~]" RESET);
+						printf(CIANO "[~] DesperdiÃ§ou seu tempo procurando algo inÃºtil para agora... Perdeu seu turno! [~]" RESET);
 						skip();
 					}
 					break;
 				default:
 					system("cls");
-					printf(CIANO "[~] Bartira não teve tempo de reação! (Usuário inseriu um valor inválido) Perdeu o turno! [~]" RESET);
+					printf(CIANO "[~] Bartira nÃ£o teve tempo de reaÃ§Ã£o! (UsuÃ¡rio inseriu um valor invÃ¡lido) Perdeu o turno! [~]" RESET);
 					skip();
 					break;
 			}
 		}
 		
-		//Turno do dragão	
+		//Turno do dragÃ£o	
 		if(perder_vida_dragon > 0)
 		{
 			dg->vida -= 3;
 			perder_vida_dragon--;
 			system("cls");
-			printf("%s perdeu 3 de vida por condição de batalha!",dg->nome);
+			printf("%s perdeu 3 de vida por condiÃ§Ã£o de batalha!",dg->nome);
 			skip();	
 		}
 		if(dg->vida <= 0)
 		{
 			system("cls");
-			printf("%s deu seu ultimo suspiro... (Dragão zerou a vida)\n\n GAME OVER!",dg->nome);
+			printf("%s deu seu ultimo suspiro... (DragÃ£o zerou a vida)\n\n GAME OVER!",dg->nome);
 			skip();
 			exit(0);
 		}
@@ -569,33 +569,33 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 		{
 			perder_turno_dragon = 0;
 			system("cls");
-			printf("%s é incapaz de jogar seu turno! Passou a vez!",dg->nome);
+			printf("%s Ã© incapaz de jogar seu turno! Passou a vez!",dg->nome);
 			skip();	
 		}
 		else
 		{
-			//Opções de combate do Dragão
+			//OpÃ§Ãµes de combate do DragÃ£o
 			system("cls");
-			printf("O que %s irá fazer?\n\n",dg->nome);
+			printf("O que %s irÃ¡ fazer?\n\n",dg->nome);
 			printf(AMARELO "1. Bola de fogo " VERDE "(5 de dano/60%% de chance de queimar)\n" RESET);
-			printf(AMARELO "2. Descarga Elétrica " VERDE "(5 de dano/40%% de chance de paralisar)\n" RESET);
-			printf(AMARELO "3. Terremoto " VERDE "(Alvos terrestres recebem 10 de dano/-Velocidade/Alvos voadores não recebem dano/50%% de chance de dobrar o dano.\n" RESET);
+			printf(AMARELO "2. Descarga ElÃ©trica " VERDE "(5 de dano/40%% de chance de paralisar)\n" RESET);
+			printf(AMARELO "3. Terremoto " VERDE "(Alvos terrestres recebem 10 de dano/-Velocidade/Alvos voadores nÃ£o recebem dano/50%% de chance de dobrar o dano.\n" RESET);
 			printf(AMARELO "4. Raio de Gelo " VERDE "(O inimigo perde 1 turno.)\n" RESET);
-			printf(MAGENTA "\n\n\n\nVIDA (GUARDIÃ): %d/%d\tVIDA (DRAGÃO): %d/%d\tVIDA(INIMIGO): %d\tFLECHAS: %d\n\n" RESET,gd->vida,gd->vida_max,dg->vida,dg->vida_max,op.vida,gd->flechas);
+			printf(MAGENTA "\n\n\n\nVIDA (GUARDIÃƒ): %d/%d\tVIDA (DRAGÃƒO): %d/%d\tVIDA(INIMIGO): %d\tFLECHAS: %d\n\n" RESET,gd->vida,gd->vida_max,dg->vida,dg->vida_max,op.vida,gd->flechas);
 			select = getch();
 			
-			//Verificando obediencia do Dragão pela afinidade
+			//Verificando obediencia do DragÃ£o pela afinidade
 			if(dg->afinidade < 3 && dg->afinidade >= 0 && 1 + rand() % 100 <= 30)
 			{
 				system("cls");
-				printf("%s está rebelde! Não quis te obedecer!",dg->nome);
+				printf("%s estÃ¡ rebelde! NÃ£o quis te obedecer!",dg->nome);
 				skip();	
 			}
 			else if(dg->afinidade < 0 && 1 + rand() % 100 <= 50)
 			{
 				gd->vida-=3;
 				system("cls");
-				printf("%s é maligno! Atacou você, causando 3 de dano!",dg->nome);
+				printf("%s Ã© maligno! Atacou vocÃª, causando 3 de dano!",dg->nome);
 				skip();	
 			}
 			else
@@ -627,7 +627,7 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 								{
 									perder_vida_oponente = 3;
 									system("cls");
-									printf("%s está queimando!",op.nome);
+									printf("%s estÃ¡ queimando!",op.nome);
 									skip();
 								}
 							}
@@ -635,11 +635,11 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 						else
 						{
 							system("cls");
-							printf("Você errou o ataque!");
+							printf("VocÃª errou o ataque!");
 							skip();
 						}
 						break;
-					case '2': //2. Descarga Elétrica
+					case '2': //2. Descarga ElÃ©trica
 						velocidade_guardian = rand() % 10;
 						velocidade_oponente = rand() % 10;
 						if(velocidade_guardian > velocidade_oponente)
@@ -664,7 +664,7 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 								{
 									perder_turno_oponente = 1;
 									system("cls");
-									printf("%s está paralisado!",op.nome);
+									printf("%s estÃ¡ paralisado!",op.nome);
 									skip();
 								}	
 							}	
@@ -672,7 +672,7 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 						else
 						{
 							system("cls");
-							printf("Você errou o ataque!");
+							printf("VocÃª errou o ataque!");
 							skip();
 						}
 						break;
@@ -685,7 +685,7 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 							{
 								op.vida -= 20;
 								system("cls");
-								printf("%s perdeu 20 de vida! Dano crítico!",op.nome);
+								printf("%s perdeu 20 de vida! Dano crÃ­tico!",op.nome);
 								skip();	
 							}
 							if(op.vida > 0)
@@ -706,7 +706,7 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 						else
 						{
 							system("cls");
-							printf("Você errou o ataque!");
+							printf("VocÃª errou o ataque!");
 							skip();
 						}
 						break;
@@ -719,26 +719,26 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 							{
 								perder_turno_oponente = 1;
 								system("cls");
-								printf("%s está congelado!",op.nome);
+								printf("%s estÃ¡ congelado!",op.nome);
 								skip();
 							}
 							else
 							{
 								system("cls");
-								printf("O oponente já está congelado! O ataque foi inútil!");
+								printf("O oponente jÃ¡ estÃ¡ congelado! O ataque foi inÃºtil!");
 								skip();	
 							}
 						}
 						else
 						{
 							system("cls");
-							printf("Você errou o ataque!");
+							printf("VocÃª errou o ataque!");
 							skip();
 						}
 						break;
 					default: 
 						system("cls");
-						printf("%s não teve tempo de reação! (Usuário inseriu um valor inválido) Perdeu o turno!",dg->nome);
+						printf("%s nÃ£o teve tempo de reaÃ§Ã£o! (UsuÃ¡rio inseriu um valor invÃ¡lido) Perdeu o turno!",dg->nome);
 						skip();
 						break;
 				}
@@ -751,7 +751,7 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 			op.vida -= 3;
 			perder_vida_oponente--;
 			system("cls");
-			printf("%s perdeu 3 de vida por condição de batalha!",op.nome);
+			printf("%s perdeu 3 de vida por condiÃ§Ã£o de batalha!",op.nome);
 			skip();	
 		}
 		if(op.vida <= 0)
@@ -765,7 +765,7 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 		{
 			perder_turno_oponente = 0;
 			system("cls");
-			printf("%s é incapaz de jogar seu turno! Passou a vez!",op.nome);
+			printf("%s Ã© incapaz de jogar seu turno! Passou a vez!",op.nome);
 			skip();	
 		}
 		else
@@ -774,7 +774,7 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 			switch(ataques)
 			{
 				case 1:
-					//Habilidade 1 - Maldição: Causa 2(dg)/5(gd) de dano. Chance de 100% de amaldiçoar. Maldição: Alvo perde 3 de vida por 3 rodadas.
+					//Habilidade 1 - MaldiÃ§Ã£o: Causa 2(dg)/5(gd) de dano. Chance de 100% de amaldiÃ§oar. MaldiÃ§Ã£o: Alvo perde 3 de vida por 3 rodadas.
 					select = (rand() % 10) + 1;
 					if(select > 5)
 					{
@@ -784,13 +784,13 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 						{
 							gd->vida -= 2;
 							system("cls");
-							printf("Guardião Caveira jogou um feitiço em Bartira, mas ela conseguiu defender com o escudo, sofrendo menos dano!");
+							printf("GuardiÃ£o Caveira jogou um feitiÃ§o em Bartira, mas ela conseguiu defender com o escudo, sofrendo menos dano!");
 							skip();
 							if(perder_vida_guardian == 0)
 							{
 								perder_vida_guardian = 3;
 								system("cls");
-								printf("Guardião Caveira jogou um feitiço e amaldiçoou Bartira! Ela perderá vida com o tempo.");
+								printf("GuardiÃ£o Caveira jogou um feitiÃ§o e amaldiÃ§oou Bartira! Ela perderÃ¡ vida com o tempo.");
 								skip();	
 							}	
 						}
@@ -798,20 +798,20 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 						{
 							gd->vida -= 5;
 							system("cls");
-							printf("Guardião Caveira jogou um feitiço em Bartira, causando 5 de dano!");
+							printf("GuardiÃ£o Caveira jogou um feitiÃ§o em Bartira, causando 5 de dano!");
 							skip();
 							if(perder_vida_guardian == 0)
 							{
 								perder_vida_guardian = 3;
 								system("cls");
-								printf("Guardião Caveira jogou um feitiço e amaldiçoou Bartira! Ela perderá vida com o tempo.");
+								printf("GuardiÃ£o Caveira jogou um feitiÃ§o e amaldiÃ§oou Bartira! Ela perderÃ¡ vida com o tempo.");
 								skip();	
 							}
 						}
 						else
 						{
 							system("cls");
-							printf("Guardião Caveira errou o ataque!");
+							printf("GuardiÃ£o Caveira errou o ataque!");
 							skip();	
 						}
 					}
@@ -823,25 +823,25 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 						{
 							dg->vida -= 2;
 							system("cls");
-							printf("Guardião Caveira jogou um feitiço em %s, causando 2 de dano!",dg->nome);
+							printf("GuardiÃ£o Caveira jogou um feitiÃ§o em %s, causando 2 de dano!",dg->nome);
 							skip();
 							if(perder_vida_dragon == 0)
 							{
 								perder_vida_dragon = 3;
 								system("cls");
-								printf("Guardião Caveira jogou um feitiço e amaldiçoou %s! Ela perderá vida com o tempo.",dg->nome);
+								printf("GuardiÃ£o Caveira jogou um feitiÃ§o e amaldiÃ§oou %s! Ela perderÃ¡ vida com o tempo.",dg->nome);
 								skip();	
 							}
 						}
 						else
 						{
 							system("cls");
-							printf("Guardião Caveira errou o ataque!");
+							printf("GuardiÃ£o Caveira errou o ataque!");
 							skip();	
 						}
 					}
 					break;
-				case 2: //Habilidade 2 - Jogar Osso: Causa 2(dg)/5(gd) de dano. Pode repetir até 5 vezes essa habilidade. 
+				case 2: //Habilidade 2 - Jogar Osso: Causa 2(dg)/5(gd) de dano. Pode repetir atÃ© 5 vezes essa habilidade. 
 					loop = (rand() % 5) + 1;
 					while(loop > 0)
 					{
@@ -855,20 +855,20 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 								select = (rand() % 10) + 1;
 								gd->vida -= 2;
 								system("cls");
-								printf("Guardião Caveira atingiu Bartira com osso, mas ela conseguiu defender com o escudo, sofrendo menos dano!");
+								printf("GuardiÃ£o Caveira atingiu Bartira com osso, mas ela conseguiu defender com o escudo, sofrendo menos dano!");
 								skip();
 							}
 							else if(velocidade_oponente > velocidade_guardian)
 							{	
 								gd->vida -= 5;
 								system("cls");
-								printf("Guardião Caveira arremessou um osso do seu corpo em Bartira, causando 5 de dano!");
+								printf("GuardiÃ£o Caveira arremessou um osso do seu corpo em Bartira, causando 5 de dano!");
 								skip();
 							}
 							else
 							{
 								system("cls");
-								printf("Guardião Caveira errou o ataque!");
+								printf("GuardiÃ£o Caveira errou o ataque!");
 								skip();	
 							}
 						}
@@ -880,20 +880,20 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 							{
 								dg->vida -= 2;
 								system("cls");
-								printf("Guardião Caveira arremessou um osso do seu corpo em %s, causando 2 de dano!",dg->nome);
+								printf("GuardiÃ£o Caveira arremessou um osso do seu corpo em %s, causando 2 de dano!",dg->nome);
 								skip();
 							}
 							else
 							{
 								system("cls");
-								printf("Guardião Caveira errou o ataque!");
+								printf("GuardiÃ£o Caveira errou o ataque!");
 								skip();	
 							}
 						}
 						loop--;
 					}
 					break;
-				case 3: //Habilidade 3 - Colisão: Guardião Caveira golpeia o chão, atingindo a guardiã e o dragão ao mesmo tempo.
+				case 3: //Habilidade 3 - ColisÃ£o: GuardiÃ£o Caveira golpeia o chÃ£o, atingindo a guardiÃ£ e o dragÃ£o ao mesmo tempo.
 					velocidade_guardian = rand() % 10;
 					velocidade_oponente = rand() % 10;
 					velocidade_dragon = rand() % 10;
@@ -902,55 +902,55 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 						select = (rand() % 10) + 1;
 						gd->vida -= 2;
 						system("cls");
-						printf("Guardião Caveira acertou Bartira, mas ela conseguiu defender com o escudo, sofrendo menos dano!");
+						printf("GuardiÃ£o Caveira acertou Bartira, mas ela conseguiu defender com o escudo, sofrendo menos dano!");
 						skip();
 						
 						//Passiva - Tontura: Chance de 100% de Tontura. Tontura: Alvo perde o turno.
 						perder_turno_guardian = 1;
 						perder_turno_dragon = 1;
 						system("cls");
-						printf("Guardião Caveira deixou Bártira e %s tontos com o impacto!",dg->nome);
+						printf("GuardiÃ£o Caveira deixou BÃ¡rtira e %s tontos com o impacto!",dg->nome);
 						skip();	
 					}
 					else if(velocidade_oponente > velocidade_guardian)
 					{
 						gd->vida -= 5;
 						system("cls");
-						printf("Bartira foi arremessada ao chão pela impacto do Guardião Caveira, perdendo 5 de vida!");
+						printf("Bartira foi arremessada ao chÃ£o pela impacto do GuardiÃ£o Caveira, perdendo 5 de vida!");
 						skip();
 						
 						//Passiva - Tontura: Chance de 100% de Tontura. Tontura: Alvo perde o turno.
 						perder_turno_guardian = 1;
 						perder_turno_dragon = 1;
 						system("cls");
-						printf("Guardião Caveira deixou Bártira e %s tontos com o impacto!",dg->nome);
+						printf("GuardiÃ£o Caveira deixou BÃ¡rtira e %s tontos com o impacto!",dg->nome);
 						skip();	 
 							
 					}
 					else
 					{
 						system("cls");
-						printf("Guardião Caveira fez um impacto, mas Bártira desviou!");
+						printf("GuardiÃ£o Caveira fez um impacto, mas BÃ¡rtira desviou!");
 						skip();	
 					}
 					if(velocidade_oponente > velocidade_dragon)
 					{
 						dg->vida -= 2;
 						system("cls");
-						printf("%s foi arremessado ao chão pela impacto do Guardião Caveira, perdendo 2 de vida!",dg->nome);
+						printf("%s foi arremessado ao chÃ£o pela impacto do GuardiÃ£o Caveira, perdendo 2 de vida!",dg->nome);
 						skip();
 						
 						//Passiva - Tontura: Chance de 100% de Tontura. Tontura: Alvo perde o turno.
 						perder_turno_guardian = 1;
 						perder_turno_dragon = 1;
 						system("cls");
-						printf("Guardião Caveira deixou Bártira e %s tontos com o impacto!",dg->nome);
+						printf("GuardiÃ£o Caveira deixou BÃ¡rtira e %s tontos com o impacto!",dg->nome);
 						skip();	
 					}
 					else
 					{
 						system("cls");
-						printf("Guardião Caveira fez um impacto, mas %s desviou!",dg->nome);
+						printf("GuardiÃ£o Caveira fez um impacto, mas %s desviou!",dg->nome);
 						skip();	
 					}
 					break;
@@ -960,14 +960,14 @@ void boss(struct Dragon *dg, struct Guardian *gd)
 		if(gd->vida <= 0)
 		{
 			system("cls");
-			printf("Bartira deu seu ultimo suspiro... (Guardiã zerou a vida)\n\n GAME OVER!");
+			printf("Bartira deu seu ultimo suspiro... (GuardiÃ£ zerou a vida)\n\n GAME OVER!");
 			exit(0);
 		}
 		
 		if(dg->vida <= 0)
 		{
 			system("cls");
-			printf("%s deu seu ultimo suspiro... (Dragão zerou a vida)\n\n GAME OVER!",dg->nome);
+			printf("%s deu seu ultimo suspiro... (DragÃ£o zerou a vida)\n\n GAME OVER!",dg->nome);
 			exit(0);
 		}
 	}
@@ -978,16 +978,16 @@ void recompensa(struct Dragon *dg, struct Guardian *gd)
 {
 	int i, cheio=0;
 	system("cls");
-	printf(CIANO "[~] Você conseguiu vencer o confronto! [~]" RESET);
+	printf(CIANO "[~] VocÃª conseguiu vencer o confronto! [~]" RESET);
 	skip();
 	if(1 + rand() % 80 <= 80) 
 	{
-		//Verificar se a mochila está cheia e recompensar com um item no primeiro espaço vazio.
+		//Verificar se a mochila estÃ¡ cheia e recompensar com um item no primeiro espaÃ§o vazio.
 		for(i=0;i<10;i++) {if(gd->mochila[i] != 0) cheio++;}
 		if(cheio == 10)
 		{
 			system("cls");
-			printf(VERMELHO "[!] Mochila cheia... Não poderá receber mais recompensas! [!]" RESET); 
+			printf(VERMELHO "[!] Mochila cheia... NÃ£o poderÃ¡ receber mais recompensas! [!]" RESET); 
 			skip();
 		}
 		else
@@ -1007,13 +1007,13 @@ void recompensa(struct Dragon *dg, struct Guardian *gd)
 						case 2:
 							gd->mochila[i] = 1;
 							system("cls");
-							printf(VERDE "[!] Recompensa: Poção de cura (Guardiã) [!]" RESET); 
+							printf(VERDE "[!] Recompensa: PoÃ§Ã£o de cura (GuardiÃ£) [!]" RESET); 
 							skip();
 							break;
 						case 3:
 							gd->mochila[i] = 2;
 							system("cls"); 
-							printf(VERDE "[!] Recompensa: Poção de cura (Dragão) [!]" RESET); 
+							printf(VERDE "[!] Recompensa: PoÃ§Ã£o de cura (DragÃ£o) [!]" RESET); 
 							skip();
 							break;
 						case 4:
@@ -1031,7 +1031,7 @@ void recompensa(struct Dragon *dg, struct Guardian *gd)
 	else
 	{
 		system("cls");
-		printf(VERDE "[!] Não conseguiu achar nenhuma recompensa... [!]" RESET); 
+		printf(VERDE "[!] NÃ£o conseguiu achar nenhuma recompensa... [!]" RESET); 
 		skip();
 	}	
 }
@@ -1065,7 +1065,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 		int voador;
 	}op;
 	
-	//Definição da Struct do oponente, após sorteio entre os quatro tipos de inimigo.
+	//DefiniÃ§Ã£o da Struct do oponente, apÃ³s sorteio entre os quatro tipos de inimigo.
 	switch(oponente)
 	{
 		case 1:
@@ -1084,13 +1084,13 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 			op.voador = 1;
 			break;
 		case 4:
-			strcpy(op.nome,"Gárgula");
+			strcpy(op.nome,"GÃ¡rgula");
 			op.vida = 20;
 			op.voador = 1;
 			break;
 	}
 	
-	//Anúncio do confronto
+	//AnÃºncio do confronto
 	system("cls");
 	printf(VERMELHO "[~] %s aparece querendo batalhar! [~]" RESET,op.nome);
 	skip();
@@ -1098,7 +1098,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 	//Batalha
 	while(1)
 	{
-		//Turno da guardiã
+		//Turno da guardiÃ£
 		if(defesa_guardian == 1)
 		{
 			defesa_guardian == 0;
@@ -1108,13 +1108,13 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 			gd->vida -= 3;
 			perder_vida_guardian--;
 			system("cls");
-			printf(VERMELHO "[~] Bartira perdeu 3 de vida por condição de batalha! [~]" RESET);
+			printf(VERMELHO "[~] Bartira perdeu 3 de vida por condiÃ§Ã£o de batalha! [~]" RESET);
 			skip();	
 		}
 		if(gd->vida <= 0)
 		{
 			system("cls");
-			printf(VERMELHO "[~] Bartira deu seu ultimo suspiro... (Guardiã zerou a vida)\n\n GAME OVER! [~]" RESET);
+			printf(VERMELHO "[~] Bartira deu seu ultimo suspiro... (GuardiÃ£ zerou a vida)\n\n GAME OVER! [~]" RESET);
 			skip();
 			exit(0);
 		}
@@ -1122,28 +1122,28 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 		{
 			perder_turno_guardian = 0;
 			system("cls");
-			printf(VERMELHO "[~] Bartira é incapaz de jogar seu turno! Passou a vez! [~]" RESET);
+			printf(VERMELHO "[~] Bartira Ã© incapaz de jogar seu turno! Passou a vez! [~]" RESET);
 			skip();	 
 		}
 		else
 		{
-			//Opções de combate da guardiã
+			//OpÃ§Ãµes de combate da guardiÃ£
 			system("cls");
-			printf(CIANO "[~] O que a Guardiã Bartira irá fazer? [~]\n\n" RESET);
-			printf(AMARELO "1. Golpes rápidos com a Espada (5 de dano / +Velocidade)\n");
+			printf(CIANO "[~] O que a GuardiÃ£ Bartira irÃ¡ fazer? [~]\n\n" RESET);
+			printf(AMARELO "1. Golpes rÃ¡pidos com a Espada (5 de dano / +Velocidade)\n");
 			printf("2. Golpes lentos com o Machado (15 de dano / -Velocidade)\n");
 			printf("3. Disparos distantes com Arco e Flecha (x%d) (5 de dano (terrestre) / 10 de dano (voador)\n",gd->flechas);
 			printf("4. Defender-se com o Escudo (Defende metade do dano)\n");
 			printf("5. Usar item\n"RESET);	
-			printf(MAGENTA "\n\n\n\nVIDA (GUARDIÃ): %d/%d\tVIDA (DRAGÃO): %d/%d\tVIDA(INIMIGO): %d\tFLECHAS: %d\n\n" RESET,gd->vida,gd->vida_max,dg->vida,dg->vida_max,op.vida,gd->flechas);	
+			printf(MAGENTA "\n\n\n\nVIDA (GUARDIÃƒ): %d/%d\tVIDA (DRAGÃƒO): %d/%d\tVIDA(INIMIGO): %d\tFLECHAS: %d\n\n" RESET,gd->vida,gd->vida_max,dg->vida,dg->vida_max,op.vida,gd->flechas);	
 			select = getch();
 			switch(select)
 			{
-				case '1': //1. Golpes rápidos com a Espada
+				case '1': //1. Golpes rÃ¡pidos com a Espada
 					if(defesa_oponente == 1)
 						{
 							system("cls");
-							printf("[~] Harpia alçou voo... Está muito longe para acertar um ataque! [~]",op.nome);
+							printf("[~] Harpia alÃ§ou voo... EstÃ¡ muito longe para acertar um ataque! [~]",op.nome);
 							skip();	
 							break;
 						}
@@ -1170,7 +1170,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 					else
 					{
 						system("cls");
-						printf("[~] Você errou o ataque! [~]");
+						printf("[~] VocÃª errou o ataque! [~]");
 						skip();
 					}
 					break;
@@ -1178,7 +1178,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 					if(defesa_oponente == 1)
 					{
 						system("cls");
-						printf("[~] Harpia alçou voo... Está muito longe para acertar um ataque! [~]",op.nome);
+						printf("[~] Harpia alÃ§ou voo... EstÃ¡ muito longe para acertar um ataque! [~]",op.nome);
 						skip();	
 						break;
 					}
@@ -1205,7 +1205,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 					else
 					{
 						system("cls");
-						printf("Você errou o ataque!");
+						printf("VocÃª errou o ataque!");
 						skip();
 					}
 					break;
@@ -1213,7 +1213,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 					if(defesa_oponente == 1)
 					{
 						system("cls");
-						printf("[~] Harpia alçou voo... Está muito longe para acertar um ataque! [~]",op.nome);
+						printf("[~] Harpia alÃ§ou voo... EstÃ¡ muito longe para acertar um ataque! [~]",op.nome);
 						skip();	
 						break;
 					}
@@ -1264,31 +1264,31 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 						else
 						{
 							system("cls");
-							printf("Você errou a flecha!");
+							printf("VocÃª errou a flecha!");
 							skip();
 						}
 					}
 					else
 					{
 						system("cls");
-						printf("Ao procurar na aljava, Bartira descobriu que não tem mais flechas! Perdeu o turno!");
+						printf("Ao procurar na aljava, Bartira descobriu que nÃ£o tem mais flechas! Perdeu o turno!");
 						skip();
 					}
 					break;
 				case '4':
 					defesa_guardian = 1;
 					system("cls");
-					printf("Você está em guarda!");
+					printf("VocÃª estÃ¡ em guarda!");
 					skip();
 					break;
 				case '5':
 					for(i=0;i<10;i++)
 					{
 						if(gd->mochila[i] == 0) strcpy(itens[i],"<Vazio>");
-						else if(gd->mochila[i] == 1) strcpy(itens[i],"Poção de Cura (Guardiã)");
-						else if(gd->mochila[i] == 2) strcpy(itens[i],"Poção de Cura (Dragão)");
+						else if(gd->mochila[i] == 1) strcpy(itens[i],"PoÃ§Ã£o de Cura (GuardiÃ£)");
+						else if(gd->mochila[i] == 2) strcpy(itens[i],"PoÃ§Ã£o de Cura (DragÃ£o)");
 						else if(gd->mochila[i] == 3) strcpy(itens[i],"Bezerro");
-						else if(gd->mochila[i] == 4) strcpy(itens[i],"Fragmento Mágico");
+						else if(gd->mochila[i] == 4) strcpy(itens[i],"Fragmento MÃ¡gico");
 					}
 					system("cls");
 					printf(MAGENTA "\n|==========| MOCHILA |==========|\n\n" RESET);
@@ -1304,50 +1304,50 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 					printf(MAGENTA"9.  " RESET "%s\n", itens[9]);
 					select = getch();
 					num = select - '0';
-					if(strcmp(itens[num],"Poção de Cura (Guardiã)") == 0)
+					if(strcmp(itens[num],"PoÃ§Ã£o de Cura (GuardiÃ£)") == 0)
 					{
 						if(gd->vida <= 20)
 						{
 							gd->vida += 10;
 							system("cls");
-							printf(CIANO "[~] Bartira bebeu a poção e curou 10 de vida! [~]" RESET);
+							printf(CIANO "[~] Bartira bebeu a poÃ§Ã£o e curou 10 de vida! [~]" RESET);
 							skip();
 						}
 						else if(gd->vida > 20 && gd->vida < 30)
 						{
 							gd->vida = 30;
 							system("cls");
-							printf(CIANO "[~] Bartira bebeu a poção e curou 10 de vida! [~]" RESET);
+							printf(CIANO "[~] Bartira bebeu a poÃ§Ã£o e curou 10 de vida! [~]" RESET);
 							skip();
 						}
 						else
 						{
 							system("cls");
-							printf(CIANO "[~] Bartira bebeu a poção... Mas já estava com a vida máxima! [~]" RESET);
+							printf(CIANO "[~] Bartira bebeu a poÃ§Ã£o... Mas jÃ¡ estava com a vida mÃ¡xima! [~]" RESET);
 							skip();
 						}
 						gd->mochila[num] = 0;
 					}
-					else if(strcmp(itens[num],"Poção de Cura (Dragão)") == 0)
+					else if(strcmp(itens[num],"PoÃ§Ã£o de Cura (DragÃ£o)") == 0)
 					{
 						if(dg->vida <= 5)
 						{
 							dg->vida += 5;
 							system("cls");
-							printf(CIANO "[~] %s bebeu a poção e curou 5 de vida! [~]" RESET,dg->nome);
+							printf(CIANO "[~] %s bebeu a poÃ§Ã£o e curou 5 de vida! [~]" RESET,dg->nome);
 							skip();
 						}
 						else if(dg->vida > 5 && dg->vida < 10)
 						{
 							dg->vida = 10;
 							system("cls");
-							printf(CIANO "[~] %s bebeu a poção e curou 5 de vida! [~]" RESET,dg->nome);
+							printf(CIANO "[~] %s bebeu a poÃ§Ã£o e curou 5 de vida! [~]" RESET,dg->nome);
 							skip();
 						}
 						else
 						{
 							system("cls");
-							printf(CIANO "[~] %s bebeu a poção, mas já estava com a vida máxima! [~]" RESET,dg->nome);
+							printf(CIANO "[~] %s bebeu a poÃ§Ã£o, mas jÃ¡ estava com a vida mÃ¡xima! [~]" RESET,dg->nome);
 							skip();
 						}
 						gd->mochila[num] = 0;
@@ -1355,33 +1355,33 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 					else
 					{
 						system("cls");
-						printf(CIANO "[~] Você não pode usar isso agora! [~]" RESET);
+						printf(CIANO "[~] VocÃª nÃ£o pode usar isso agora! [~]" RESET);
 						skip();
-						printf(CIANO "[~] Desperdiçou seu tempo procurando algo inútil para agora... Perdeu seu turno! [~]" RESET);
+						printf(CIANO "[~] DesperdiÃ§ou seu tempo procurando algo inÃºtil para agora... Perdeu seu turno! [~]" RESET);
 						skip();
 					}
 					break;
 				default:
 					system("cls");
-					printf(CIANO "[~] Bartira não teve tempo de reação! (Usuário inseriu um valor inválido) Perdeu o turno! [~]" RESET);
+					printf(CIANO "[~] Bartira nÃ£o teve tempo de reaÃ§Ã£o! (UsuÃ¡rio inseriu um valor invÃ¡lido) Perdeu o turno! [~]" RESET);
 					skip();
 					break;
 			}
 		}
 		
-		//Turno do dragão	
+		//Turno do dragÃ£o	
 		if(perder_vida_dragon > 0)
 		{
 			dg->vida -= 3;
 			perder_vida_dragon--;
 			system("cls");
-			printf("%s perdeu 3 de vida por condição de batalha!",dg->nome);
+			printf("%s perdeu 3 de vida por condiÃ§Ã£o de batalha!",dg->nome);
 			skip();	
 		}
 		if(dg->vida <= 0)
 		{
 			system("cls");
-			printf("%s deu seu ultimo suspiro... (Dragão zerou a vida)\n\n GAME OVER!",dg->nome);
+			printf("%s deu seu ultimo suspiro... (DragÃ£o zerou a vida)\n\n GAME OVER!",dg->nome);
 			skip();
 			exit(0);
 		}
@@ -1389,33 +1389,33 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 		{
 			perder_turno_dragon = 0;
 			system("cls");
-			printf("%s é incapaz de jogar seu turno! Passou a vez!",dg->nome);
+			printf("%s Ã© incapaz de jogar seu turno! Passou a vez!",dg->nome);
 			skip();	
 		}
 		else
 		{
-			//Opções de combate do Dragão
+			//OpÃ§Ãµes de combate do DragÃ£o
 			system("cls");
-			printf("O que %s irá fazer?\n\n",dg->nome);
+			printf("O que %s irÃ¡ fazer?\n\n",dg->nome);
 			printf(AMARELO "1. Bola de fogo " VERDE "(5 de dano/60%% de chance de queimar)\n" RESET);
-			printf(AMARELO "2. Descarga Elétrica " VERDE "(5 de dano/40%% de chance de paralisar)\n" RESET);
-			printf(AMARELO "3. Terremoto " VERDE "(Alvos terrestres recebem 10 de dano/-Velocidade/Alvos voadores não recebem dano/50%% de chance de dobrar o dano.\n" RESET);
+			printf(AMARELO "2. Descarga ElÃ©trica " VERDE "(5 de dano/40%% de chance de paralisar)\n" RESET);
+			printf(AMARELO "3. Terremoto " VERDE "(Alvos terrestres recebem 10 de dano/-Velocidade/Alvos voadores nÃ£o recebem dano/50%% de chance de dobrar o dano.\n" RESET);
 			printf(AMARELO "4. Raio de Gelo " VERDE "(O inimigo perde 1 turno.)\n" RESET);
-			printf(MAGENTA "\n\n\n\nVIDA (GUARDIÃ): %d/%d\tVIDA (DRAGÃO): %d/%d\tVIDA(INIMIGO): %d\tFLECHAS: %d\n\n" RESET,gd->vida,gd->vida_max,dg->vida,dg->vida_max,op.vida,gd->flechas);
+			printf(MAGENTA "\n\n\n\nVIDA (GUARDIÃƒ): %d/%d\tVIDA (DRAGÃƒO): %d/%d\tVIDA(INIMIGO): %d\tFLECHAS: %d\n\n" RESET,gd->vida,gd->vida_max,dg->vida,dg->vida_max,op.vida,gd->flechas);
 			select = getch();
 			
-			//Verificando obediencia do Dragão pela afinidade
+			//Verificando obediencia do DragÃ£o pela afinidade
 			if(dg->afinidade < 3 && dg->afinidade >= 0 && 1 + rand() % 100 <= 30)
 			{
 				system("cls");
-				printf("%s está rebelde! Não quis te obedecer!",dg->nome);
+				printf("%s estÃ¡ rebelde! NÃ£o quis te obedecer!",dg->nome);
 				skip();	
 			}
 			else if(dg->afinidade < 0 && 1 + rand() % 100 <= 50)
 			{
 				gd->vida-=3;
 				system("cls");
-				printf("%s é maligno! Atacou você, causando 3 de dano!",dg->nome);
+				printf("%s Ã© maligno! Atacou vocÃª, causando 3 de dano!",dg->nome);
 				skip();	
 			}
 			else
@@ -1426,7 +1426,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 						if(defesa_oponente == 1)
 							{
 								system("cls");
-								printf("[~] Harpia alçou voo... Está muito longe para acertar um ataque! [~]",op.nome);
+								printf("[~] Harpia alÃ§ou voo... EstÃ¡ muito longe para acertar um ataque! [~]",op.nome);
 								skip();	
 								break;
 							}
@@ -1454,7 +1454,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 								{
 									perder_vida_oponente = 3;
 									system("cls");
-									printf("%s está queimando!",op.nome);
+									printf("%s estÃ¡ queimando!",op.nome);
 									skip();
 								}
 							}
@@ -1462,15 +1462,15 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 						else
 						{
 							system("cls");
-							printf("Você errou o ataque!");
+							printf("VocÃª errou o ataque!");
 							skip();
 						}
 						break;
-					case '2': //2. Descarga Elétrica
+					case '2': //2. Descarga ElÃ©trica
 						if(defesa_oponente == 1)
 							{
 								system("cls");
-								printf("[~] Harpia alçou voo... Está muito longe para acertar um ataque! [~]",op.nome);
+								printf("[~] Harpia alÃ§ou voo... EstÃ¡ muito longe para acertar um ataque! [~]",op.nome);
 								skip();	
 								break;
 							}
@@ -1498,7 +1498,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 								{
 									perder_turno_oponente = 1;
 									system("cls");
-									printf("%s está paralisado!",op.nome);
+									printf("%s estÃ¡ paralisado!",op.nome);
 									skip();
 								}	
 							}	
@@ -1506,7 +1506,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 						else
 						{
 							system("cls");
-							printf("Você errou o ataque!");
+							printf("VocÃª errou o ataque!");
 							skip();
 						}
 						break;
@@ -1514,7 +1514,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 						if(defesa_oponente == 1)
 						{
 							system("cls");
-							printf("[~] Harpia alçou voo... Está muito longe para acertar um ataque! [~]",op.nome);
+							printf("[~] Harpia alÃ§ou voo... EstÃ¡ muito longe para acertar um ataque! [~]",op.nome);
 							skip();	
 							break;
 						}
@@ -1528,7 +1528,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 								{
 									op.vida -= 20;
 									system("cls");
-									printf("%s perdeu 20 de vida! Dano crítico!",op.nome);
+									printf("%s perdeu 20 de vida! Dano crÃ­tico!",op.nome);
 									skip();	
 								}
 								if(op.vida > 0)
@@ -1549,14 +1549,14 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 							else
 							{
 								system("cls");
-								printf("%s é voador e não recebe dano do terremoto!",op.nome);
+								printf("%s Ã© voador e nÃ£o recebe dano do terremoto!",op.nome);
 								skip();	
 							}
 						}
 						else
 						{
 							system("cls");
-							printf("Você errou o ataque!");
+							printf("VocÃª errou o ataque!");
 							skip();
 						}
 						break;
@@ -1564,7 +1564,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 						if(defesa_oponente == 1)
 						{
 							system("cls");
-							printf("[~] Harpia alçou voo... Está muito longe para acertar um ataque! [~]",op.nome);
+							printf("[~] Harpia alÃ§ou voo... EstÃ¡ muito longe para acertar um ataque! [~]",op.nome);
 							skip();	
 							break;
 						}
@@ -1576,26 +1576,26 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 							{
 								perder_turno_oponente = 1;
 								system("cls");
-								printf("%s está congelado!",op.nome);
+								printf("%s estÃ¡ congelado!",op.nome);
 								skip();
 							}
 							else
 							{
 								system("cls");
-								printf("O oponente já está congelado! O ataque foi inútil!");
+								printf("O oponente jÃ¡ estÃ¡ congelado! O ataque foi inÃºtil!");
 								skip();	
 							}
 						}
 						else
 						{
 							system("cls");
-							printf("Você errou o ataque!");
+							printf("VocÃª errou o ataque!");
 							skip();
 						}
 						break;
 					default: 
 						system("cls");
-						printf("%s não teve tempo de reação! (Usuário inseriu um valor inválido) Perdeu o turno!",dg->nome);
+						printf("%s nÃ£o teve tempo de reaÃ§Ã£o! (UsuÃ¡rio inseriu um valor invÃ¡lido) Perdeu o turno!",dg->nome);
 						skip();
 						break;
 				}
@@ -1608,7 +1608,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 			op.vida -= 3;
 			perder_vida_oponente--;
 			system("cls");
-			printf("%s perdeu 3 de vida por condição de batalha!",op.nome);
+			printf("%s perdeu 3 de vida por condiÃ§Ã£o de batalha!",op.nome);
 			skip();	
 		}
 		if(op.vida <= 0)
@@ -1622,7 +1622,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 		{
 			perder_turno_oponente = 0;
 			system("cls");
-			printf("%s é incapaz de jogar seu turno! Passou a vez!",op.nome);
+			printf("%s Ã© incapaz de jogar seu turno! Passou a vez!",op.nome);
 			skip();	
 		}
 		else
@@ -1647,7 +1647,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 							{
 								perder_vida_guardian = 3;
 								system("cls");
-								printf("Zumbi contaminou Bartira com Necrose! Ela perderá vida com o tempo.");
+								printf("Zumbi contaminou Bartira com Necrose! Ela perderÃ¡ vida com o tempo.");
 								skip();	
 							}	
 						}
@@ -1661,7 +1661,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 							{
 								perder_vida_guardian = 3;
 								system("cls");
-								printf("Zumbi contaminou Bartira com Necrose! Ela perderá vida com o tempo.");
+								printf("Zumbi contaminou Bartira com Necrose! Ela perderÃ¡ vida com o tempo.");
 								skip();	
 							}
 						}
@@ -1686,7 +1686,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 							{
 								perder_vida_dragon = 3;
 								system("cls");
-								printf("Zumbi contaminou %s com Necrose! Ele perderá vida com o tempo.",dg->nome);
+								printf("Zumbi contaminou %s com Necrose! Ele perderÃ¡ vida com o tempo.",dg->nome);
 								skip();	
 							}
 						}
@@ -1698,14 +1698,14 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 						}
 					}
 					
-					//Passiva - Decomposição: O zumbi perde vida com o passar do tempo.
+					//Passiva - DecomposiÃ§Ã£o: O zumbi perde vida com o passar do tempo.
 					op.vida -= 1 + rand() % 5;
 					system("cls");
-					printf("Zumbi está se desmembrando devido a decomposição... perdeu um pouco de vida!");
+					printf("Zumbi estÃ¡ se desmembrando devido a decomposiÃ§Ã£o... perdeu um pouco de vida!");
 					skip();
 					break;
 				case 2: //Esqueleto
-					//Habilidade - Jogar Osso: Causa 2(dg)/5(gd) de dano. Pode repetir até 3 vezes essa habilidade. 
+					//Habilidade - Jogar Osso: Causa 2(dg)/5(gd) de dano. Pode repetir atÃ© 3 vezes essa habilidade. 
 					loop = (rand() % 3) + 1;
 					count = loop;
 					while(loop > 0)
@@ -1761,7 +1761,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 					//Passiva - Desossar: Toda vez que ataca, ele perde vida.
 					op.vida -= (1 + rand() % 3)*count;
 					system("cls");
-					printf("Após tirar ossos do seu corpo, o esqueleto perdeu pontos de vida para cada vez que atacou!");
+					printf("ApÃ³s tirar ossos do seu corpo, o esqueleto perdeu pontos de vida para cada vez que atacou!");
 					skip();
 					break;
 				case 3: //Harpia
@@ -1812,12 +1812,12 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 						}
 					}
 					
-					//Passiva - Voo Sublime: Chance de 60% de ficar inatangível por 1 rodada.
+					//Passiva - Voo Sublime: Chance de 60% de ficar inatangÃ­vel por 1 rodada.
 					if(defesa_oponente == 0)
 					{
 						defesa_oponente = 1;
 						system("cls");
-						printf("Harpia alçou voo... Está muito longe para acertar um ataque!");
+						printf("Harpia alÃ§ou voo... EstÃ¡ muito longe para acertar um ataque!");
 						skip();
 						break;
 					}
@@ -1825,13 +1825,13 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 					{
 						defesa_oponente = 0;
 						system("cls");
-						printf("Harpia desceu dos céus... Voltou a ser vulnerável a ataques!");
+						printf("Harpia desceu dos cÃ©us... Voltou a ser vulnerÃ¡vel a ataques!");
 						skip();
 						break;
 					}
 					break;
-				case 4: //Gárgula
-					//Habilidade - Colisão: A gárgula golpeia o chão, atingindo a guardiã e o dragão ao mesmo tempo.
+				case 4: //GÃ¡rgula
+					//Habilidade - ColisÃ£o: A gÃ¡rgula golpeia o chÃ£o, atingindo a guardiÃ£ e o dragÃ£o ao mesmo tempo.
 					velocidade_guardian = rand() % 10;
 					velocidade_oponente = rand() % 10;
 					velocidade_dragon = rand() % 10;
@@ -1840,7 +1840,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 						select = (rand() % 10) + 1;
 						gd->vida -= 2;
 						system("cls");
-						printf("Gárgula acertou Bartira, mas ela conseguiu defender com o escudo, sofrendo menos dano!");
+						printf("GÃ¡rgula acertou Bartira, mas ela conseguiu defender com o escudo, sofrendo menos dano!");
 						skip();
 						
 						//Passiva - Golpes Petrificantes: Chance de 60% de Petrificar. Petrificar: Alvo perde o turno.
@@ -1849,7 +1849,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 							perder_turno_guardian = 1;
 							perder_turno_dragon = 1;
 							system("cls");
-							printf("Os golpes petrificantes da Gárgula petrificaram Bártira e %s!",dg->nome);
+							printf("Os golpes petrificantes da GÃ¡rgula petrificaram BÃ¡rtira e %s!",dg->nome);
 							skip();	
 						} 
 					}
@@ -1857,7 +1857,7 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 					{
 						gd->vida -= 5;
 						system("cls");
-						printf("Bartira foi arremessada ao chão pela colisão da Gárgula, perdendo 5 de vida!");
+						printf("Bartira foi arremessada ao chÃ£o pela colisÃ£o da GÃ¡rgula, perdendo 5 de vida!");
 						skip();
 						
 						//Passiva - Golpes Petrificantes: Chance de 60% de Petrificar. Petrificar: Alvo perde o turno.
@@ -1866,21 +1866,21 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 							perder_turno_guardian = 1;
 							perder_turno_dragon = 1;
 							system("cls");
-							printf("Os golpes petrificantes da Gárgula petrificaram Bártira e %s!",dg->nome);
+							printf("Os golpes petrificantes da GÃ¡rgula petrificaram BÃ¡rtira e %s!",dg->nome);
 							skip();	
 						} 
 					}
 					else
 					{
 						system("cls");
-						printf("Gárgula fez um colisão, mas Bártira desviou!");
+						printf("GÃ¡rgula fez um colisÃ£o, mas BÃ¡rtira desviou!");
 						skip();	
 					}
 					if(velocidade_oponente > velocidade_dragon)
 					{
 						dg->vida -= 2;
 						system("cls");
-						printf("%s foi arremessado ao chão pela colisão da Gárgula, perdendo 2 de vida!",dg->nome);
+						printf("%s foi arremessado ao chÃ£o pela colisÃ£o da GÃ¡rgula, perdendo 2 de vida!",dg->nome);
 						skip();
 						
 						//Passiva - Golpes Petrificantes: Chance de 60% de Petrificar. Petrificar: Alvo perde o turno.
@@ -1889,14 +1889,14 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 							perder_turno_guardian = 1;
 							perder_turno_dragon = 1;
 							system("cls");
-							printf("Os golpes petrificantes da Gárgula petrificaram Bártira e %s!",dg->nome);
+							printf("Os golpes petrificantes da GÃ¡rgula petrificaram BÃ¡rtira e %s!",dg->nome);
 							skip();	
 						} 
 					}
 					else
 					{
 						system("cls");
-						printf("Gárgula fez um colisão, mas %s desviou!",dg->nome);
+						printf("GÃ¡rgula fez um colisÃ£o, mas %s desviou!",dg->nome);
 						skip();	
 					}
 					break;
@@ -1905,27 +1905,27 @@ void combate(struct Dragon *dg, struct Guardian *gd)
 		if(gd->vida <= 0)
 		{
 			system("cls");
-			printf("Bartira deu seu ultimo suspiro... (Guardiã zerou a vida)\n\n GAME OVER!");
+			printf("Bartira deu seu ultimo suspiro... (GuardiÃ£ zerou a vida)\n\n GAME OVER!");
 			exit(0);
 		}
 		if(dg->vida <= 0)
 		{
 			system("cls");
-			printf("%s deu seu ultimo suspiro... (Dragão zerou a vida)\n\n GAME OVER!",dg->nome);
+			printf("%s deu seu ultimo suspiro... (DragÃ£o zerou a vida)\n\n GAME OVER!",dg->nome);
 			exit(0);
 		}
 	}
 }
 
-//12- Masmorras (Missão II)
+//12- Masmorras (MissÃ£o II)
 void dungeon(struct Dragon *dg, struct Guardian *gd)
 {
 	int i, cheio=0;
 	
-	//Anúncio da Masmorra
+	//AnÃºncio da Masmorra
 	system("cls");
 	printf(VERMELHO "{#} DESAFIO DA MASMORRA {#}\n\n" RESET);
-	printf(VERMELHO "~> Enfrente uma série de inimigos e ganhe a recompensa no final!" RESET);
+	printf(VERMELHO "~> Enfrente uma sÃ©rie de inimigos e ganhe a recompensa no final!" RESET);
 	skip();
 	combate(dg,gd);
 	combate(dg,gd);
@@ -1933,7 +1933,7 @@ void dungeon(struct Dragon *dg, struct Guardian *gd)
 	combate(dg,gd);
 	combate(dg,gd);
 	
-	//Verificar se a mochila está cheia e recompensar com um item no primeiro espaço vazio. Se não houver, o fragmento ocupará os primeiros espaços, mesmo que estejam ocupados.
+	//Verificar se a mochila estÃ¡ cheia e recompensar com um item no primeiro espaÃ§o vazio. Se nÃ£o houver, o fragmento ocuparÃ¡ os primeiros espaÃ§os, mesmo que estejam ocupados.
 	for(i=0;i<10;i++) {if(gd->mochila[i] != 0) cheio++;}
 	if(cheio == 10)
 	{
@@ -1943,13 +1943,13 @@ void dungeon(struct Dragon *dg, struct Guardian *gd)
 			{
 				gd->mochila[i] = 4;
 				system("cls");
-				printf(VERDE "[!] Recompensa: Fragmento Mágico [!]" RESET); 
+				printf(VERDE "[!] Recompensa: Fragmento MÃ¡gico [!]" RESET); 
 				skip();
 				break;
 			}
 		}	
 		system("cls");
-		printf(VERDE "[!] Mochila cheia... Mas o fragmento é importante, então um item será descartado. [!]" RESET); 
+		printf(VERDE "[!] Mochila cheia... Mas o fragmento Ã© importante, entÃ£o um item serÃ¡ descartado. [!]" RESET); 
 		skip();
 	}
 	else
@@ -1960,7 +1960,7 @@ void dungeon(struct Dragon *dg, struct Guardian *gd)
 			{
 				gd->mochila[i] = 4;
 				system("cls");
-				printf(VERDE "[!] Recompensa: Fragmento Mágico [!]" RESET); 
+				printf(VERDE "[!] Recompensa: Fragmento MÃ¡gico [!]" RESET); 
 				skip();
 				break;
 			}
@@ -1974,11 +1974,11 @@ void salvar(struct Dragon *dg, struct Guardian *gd)
 	//Atribuir o nome do arquivo
 	char nome_arq[100];
 	strcpy(nome_arq,dg->nome); //Copiar a string dg->nome e colar no nome_arq
-	strcat(nome_arq, ".txt"); //Concatenar o nome_arq com .txt, que é o tipo do arquivo
+	strcat(nome_arq, ".txt"); //Concatenar o nome_arq com .txt, que Ã© o tipo do arquivo
 	
 	//Criar o arquivo ou sobrescrever
 	FILE *arq = fopen (nome_arq,"w");
-		//Ficha do dragão
+		//Ficha do dragÃ£o
 		fprintf(arq,"%s\n", dg->nome); //Linha 1
 		fprintf(arq,"%s\n", dg->local); //Linha 2
 		fprintf(arq,"%d\n", dg->local_codigo); //Linha 3
@@ -1994,7 +1994,7 @@ void salvar(struct Dragon *dg, struct Guardian *gd)
 		fprintf(arq,"%d\n", dg->afinidade); //Linha 8
 		fprintf(arq,"%d\n", dg->saciez); //Linha 9
 		fprintf(arq,"%d\n", dg->integridade_filhote); //Linha 11
-		//Ficha da guardiã
+		//Ficha da guardiÃ£
 		fprintf(arq,"%d\n", gd->vida); //Linha 14
 		fprintf(arq,"%d\n", gd->vida_max); //Linha 15
 		fprintf(arq,"%d\n", gd->flechas); //Linha 17
@@ -2015,23 +2015,23 @@ void salvar(struct Dragon *dg, struct Guardian *gd)
 void carregar(char *nome_dragon, struct Dragon *dg, struct Guardian *gd)
 {
 	//Atribuir o nome do arquivo
-	char nome_arq[100]; //Nome do arquivo (Nome do dragão)
-	char temp_nome[100]; //Variável temporária para servir de suporte para alocar o ponteiro dg->nome
+	char nome_arq[100]; //Nome do arquivo (Nome do dragÃ£o)
+	char temp_nome[100]; //VariÃ¡vel temporÃ¡ria para servir de suporte para alocar o ponteiro dg->nome
 	strcpy(nome_arq,nome_dragon); //Copiar a string nome_dragon e colar no nome_arq
-	strcat(nome_arq, ".txt"); //Concatenar o nome_arq com .txt, que é o tipo do arquivo
+	strcat(nome_arq, ".txt"); //Concatenar o nome_arq com .txt, que Ã© o tipo do arquivo
 	
 	//Ler o arquivo
 	FILE *arq = fopen (nome_arq,"r");
 		if (arq == NULL) 
 		{
 			system("cls");
-        	printf("Não existe nenhum salvamento com esse nome!");
+        	printf("NÃ£o existe nenhum salvamento com esse nome!");
         	skip();
         	return;
     	}
-		//Ficha do dragão
+		//Ficha do dragÃ£o
 		fscanf(arq,"%s", temp_nome); //Linha 1
-		dg->nome = malloc(strlen(temp_nome) + 1); //Alocar memória do nome, pois se trata de um ponteiro 
+		dg->nome = malloc(strlen(temp_nome) + 1); //Alocar memÃ³ria do nome, pois se trata de um ponteiro 
 		strcpy(dg->nome, temp_nome); //dg->nome copia a temporaria 
 		fscanf(arq," %[^\n]", dg->local); //Linha 2
 		fscanf(arq,"%d", &dg->local_codigo); //Linha 3
@@ -2047,7 +2047,7 @@ void carregar(char *nome_dragon, struct Dragon *dg, struct Guardian *gd)
 		fscanf(arq,"%d", &dg->afinidade); //Linha 10
 		fscanf(arq,"%d", &dg->saciez); //Linha 19
 		fscanf(arq,"%d", &dg->integridade_filhote); //Linha 21
-		//Ficha da guardiã
+		//Ficha da guardiÃ£
 		fscanf(arq,"%d", &gd->vida); //Linha 24
 		fscanf(arq,"%d", &gd->vida_max); //Linha 25
 		fscanf(arq,"%d", &gd->flechas); //Linha 27
@@ -2068,7 +2068,7 @@ void carregar(char *nome_dragon, struct Dragon *dg, struct Guardian *gd)
 //15- Final do dia
 void dia(int *hora, struct Dragon *dg, struct Guardian *gd)
 {
-	//No final do dia, deve-se alimentar o dragão e verificar sua integridade.
+	//No final do dia, deve-se alimentar o dragÃ£o e verificar sua integridade.
 	int i, select, alimentado = 0;
 	if(*hora >= 24)
 	{
@@ -2080,7 +2080,7 @@ void dia(int *hora, struct Dragon *dg, struct Guardian *gd)
 		skip();
 		printf(CIANO "[~] %s precisa se alimentar agora... Gostaria de alimentar %s hoje? [~]\n\n" RESET,dg->nome,dg->nome);
 		printf(AMARELO "1. Dar bezerro para %s\n" RESET,dg->nome);
-		printf(AMARELO "2. Não alimentar \n" RESET);
+		printf(AMARELO "2. NÃ£o alimentar \n" RESET);
 		select = getch();
 		switch(select)
 		{
@@ -2093,7 +2093,7 @@ void dia(int *hora, struct Dragon *dg, struct Guardian *gd)
 						alimentado = 1;
 						dg->saciez++;
 						system("cls");
-						printf(VERDE "[!] Você alimentou %s! (+Saciez) [!]\n\n" RESET,dg->nome);
+						printf(VERDE "[!] VocÃª alimentou %s! (+Saciez) [!]\n\n" RESET,dg->nome);
 						skip();
 						break;
 					}
@@ -2102,28 +2102,28 @@ void dia(int *hora, struct Dragon *dg, struct Guardian *gd)
 				{
 					dg->saciez--;
 					system("cls");
-					printf(VERMELHO "[~] Você não tem bezerros o suficiente! %s não foi alimentado! (-Saciez) [~]\n\n" RESET,dg->nome);
+					printf(VERMELHO "[~] VocÃª nÃ£o tem bezerros o suficiente! %s nÃ£o foi alimentado! (-Saciez) [~]\n\n" RESET,dg->nome);
 					skip();
 				}
 				break;
 			case '2':
 				dg->saciez--;
 				system("cls");
-				printf(VERMELHO "[~] %s não foi alimentado! (-Saciez) [~]\n\n" RESET,dg->nome);
+				printf(VERMELHO "[~] %s nÃ£o foi alimentado! (-Saciez) [~]\n\n" RESET,dg->nome);
 				skip();		
 		}
 		if(dg->vida <= 5)
 		{
 			dg->integridade_filhote--;
 			system("cls");
-			printf(VERMELHO "[~] Você deixou %s se ferir muito! (-Integridade) [~]\n\n" RESET,dg->nome);
+			printf(VERMELHO "[~] VocÃª deixou %s se ferir muito! (-Integridade) [~]\n\n" RESET,dg->nome);
 			skip();	
 		}
 		else
 		{
 			dg->integridade_filhote++;
 			system("cls");
-			printf(VERDE "[!] %s está com poucas feridas ou nenhuma! (+Integridade) [!]\n\n" RESET,dg->nome);
+			printf(VERDE "[!] %s estÃ¡ com poucas feridas ou nenhuma! (+Integridade) [!]\n\n" RESET,dg->nome);
 			skip();	
 		}
 		
@@ -2157,34 +2157,34 @@ void dia(int *hora, struct Dragon *dg, struct Guardian *gd)
 		if(dg->afinidade == 3)
 		{
 			system("cls");
-			printf(VERDE "[~] %s gosta muito de você! Ele é fiel a ti. [~]\n\n" RESET,dg->nome);
+			printf(VERDE "[~] %s gosta muito de vocÃª! Ele Ã© fiel a ti. [~]\n\n" RESET,dg->nome);
 			skip();	
 		}
 		else if(dg->afinidade < 3 && dg->afinidade >= 0)
 		{
 			system("cls");
-			printf(AMARELO "[~] %s está rebelde. Irá te desobedecer! [~]\n\n" RESET,dg->nome);
+			printf(AMARELO "[~] %s estÃ¡ rebelde. IrÃ¡ te desobedecer! [~]\n\n" RESET,dg->nome);
 			skip();	
 		}
 		else
 		{
 			system("cls");
-			printf(VERMELHO "[~] %s é maligno. Ele está muito rebelde e perigoso! [~]\n\n" RESET,dg->nome);
+			printf(VERMELHO "[~] %s Ã© maligno. Ele estÃ¡ muito rebelde e perigoso! [~]\n\n" RESET,dg->nome);
 			skip();	
 		}
 	}
 }
 
-//16- Localização e Mapa
+//16- LocalizaÃ§Ã£o e Mapa
 void Local(int *hora, struct Dragon *dg, struct Guardian *gd)  
 {
 	srand(time(NULL)); 
-	int loop=0, select; //Hora e seleção de opção
-	char p1,p2,p3,p4; //Marcação no mapa
-	if(dg->local_codigo == 1) {strcpy(dg->local,"Planície do Sol Nascente"); p1 = 'X';} else{p1 = ' ';}
-	if(dg->local_codigo == 2) {strcpy(dg->local,"Montanhas Traiçoeiras"); p2 = 'X';} else{p2 = ' ';}
+	int loop=0, select; //Hora e seleÃ§Ã£o de opÃ§Ã£o
+	char p1,p2,p3,p4; //MarcaÃ§Ã£o no mapa
+	if(dg->local_codigo == 1) {strcpy(dg->local,"PlanÃ­cie do Sol Nascente"); p1 = 'X';} else{p1 = ' ';}
+	if(dg->local_codigo == 2) {strcpy(dg->local,"Montanhas TraiÃ§oeiras"); p2 = 'X';} else{p2 = ' ';}
 	if(dg->local_codigo == 3) {strcpy(dg->local,"Lagoa Sombria"); p3 = 'X';} else{p3 = ' ';}
-	if(dg->local_codigo == 4) {strcpy(dg->local,"Baía da Caveira"); p4 = 'X';} else{p4 = ' ';}
+	if(dg->local_codigo == 4) {strcpy(dg->local,"BaÃ­a da Caveira"); p4 = 'X';} else{p4 = ' ';}
 	system("cls");
     
     switch(dg->missao)
@@ -2211,26 +2211,26 @@ void Local(int *hora, struct Dragon *dg, struct Guardian *gd)
 		
 		// Linha 1
 		printf("               +-------------+-----------+\n");
-		printf("  " VERDE "       " RESET "      ¦ " AMARELO "    [%c]  " RESET "   ¦" VERMELHO "    [%c]  " RESET "  ¦\n",p3,p4);
-		printf("               ¦    Lagoa    ¦  Baía da  ¦\n");
-		printf("               ¦   Sombria   ¦  Caveira  ¦\n");
+		printf("  " VERDE "       " RESET "      Â¦ " AMARELO "    [%c]  " RESET "   Â¦" VERMELHO "    [%c]  " RESET "  Â¦\n",p3,p4);
+		printf("               Â¦    Lagoa    Â¦  BaÃ­a da  Â¦\n");
+		printf("               Â¦   Sombria   Â¦  Caveira  Â¦\n");
 		printf("+--------------+-------------+-----------+\n");
 		
 		// Linha 2
-		printf("¦ " CIANO "    [%c]  " RESET "    ¦ " MAGENTA "    [%c]  " RESET "   ¦ " VERDE "       " RESET " \n",p1,p2);
-		printf("¦ Planície do  ¦  Montanhas  ¦          \n");
-		printf("¦ Sol Nascente ¦ Traiçoeiras ¦\n");
+		printf("Â¦ " CIANO "    [%c]  " RESET "    Â¦ " MAGENTA "    [%c]  " RESET "   Â¦ " VERDE "       " RESET " \n",p1,p2);
+		printf("Â¦ PlanÃ­cie do  Â¦  Montanhas  Â¦          \n");
+		printf("Â¦ Sol Nascente Â¦ TraiÃ§oeiras Â¦\n");
 		printf("+--------------+-------------+\n");
 		
-		printf(VERDE "~> Localização atual:" VERMELHO " %s.\n\n",dg->local);
+		printf(VERDE "~> LocalizaÃ§Ã£o atual:" VERMELHO " %s.\n\n",dg->local);
 		printf(CIANO "O que deseja fazer? \n");
 	    switch(dg->local_codigo)
 	    {
 	    	case 1:
-			    printf(AMARELO "1. Ir para a Montanhas Traiçoeiras \n");
-			    printf(AMARELO "2. Estado da Guardiã \n");
-			    printf(AMARELO "3. Estado do Dragão \n");
-			    printf(AMARELO "4. Ver Missão \n");
+			    printf(AMARELO "1. Ir para a Montanhas TraiÃ§oeiras \n");
+			    printf(AMARELO "2. Estado da GuardiÃ£ \n");
+			    printf(AMARELO "3. Estado do DragÃ£o \n");
+			    printf(AMARELO "4. Ver MissÃ£o \n");
 			    printf(AMARELO "5. Ver/Usar Itens \n");
 			    select = getch();
 			    system("cls");
@@ -2262,11 +2262,11 @@ void Local(int *hora, struct Dragon *dg, struct Guardian *gd)
 				}
 			    break;
 			case 2:
-				printf(AMARELO "1. Voltar para a Planície do Sol Nascente \n");
+				printf(AMARELO "1. Voltar para a PlanÃ­cie do Sol Nascente \n");
 			    printf(AMARELO "2. Ir para o Lagoa Sombria \n");
-			    printf(AMARELO "3. Estado da Guardiã \n");
-			    printf(AMARELO "4. Estado do Dragão \n");
-			    printf(AMARELO "5. Ver Missão \n");
+			    printf(AMARELO "3. Estado da GuardiÃ£ \n");
+			    printf(AMARELO "4. Estado do DragÃ£o \n");
+			    printf(AMARELO "5. Ver MissÃ£o \n");
 			    printf(AMARELO "6. Ver/Usar Itens \n");
 			    select = getch();
 			    system("cls");
@@ -2305,11 +2305,11 @@ void Local(int *hora, struct Dragon *dg, struct Guardian *gd)
 				}
 			    break;
 			case 3:
-				printf(AMARELO "1. Voltar para a Montanhas Traiçoeiras \n");
-			    printf(AMARELO "2. Ir para a Baía da Caveira \n");
-			    printf(AMARELO "3. Estado da Guardiã \n");
-			    printf(AMARELO "4. Estado do Dragão \n");
-			    printf(AMARELO "5. Ver Missão \n");
+				printf(AMARELO "1. Voltar para a Montanhas TraiÃ§oeiras \n");
+			    printf(AMARELO "2. Ir para a BaÃ­a da Caveira \n");
+			    printf(AMARELO "3. Estado da GuardiÃ£ \n");
+			    printf(AMARELO "4. Estado do DragÃ£o \n");
+			    printf(AMARELO "5. Ver MissÃ£o \n");
 			    printf(AMARELO "6. Ver/Usar Itens \n");
 			    select = getch();
 			    system("cls");
@@ -2349,9 +2349,9 @@ void Local(int *hora, struct Dragon *dg, struct Guardian *gd)
 			    break;
 			case 4:
 				printf(AMARELO "1. Voltar para Lagoa Sombria \n");
-			    printf(AMARELO "2. Estado da Guardiã \n");
-			    printf(AMARELO "3. Estado do Dragão \n");
-			    printf(AMARELO "4. Ver Missão \n");
+			    printf(AMARELO "2. Estado da GuardiÃ£ \n");
+			    printf(AMARELO "3. Estado do DragÃ£o \n");
+			    printf(AMARELO "4. Ver MissÃ£o \n");
 			    printf(AMARELO "5. Ver/Usar Itens \n");
 			    select = getch();
 			    system("cls");
@@ -2391,15 +2391,15 @@ void Game (struct Dragon *dg,struct Guardian *gd)
 {
 	int i,hora=1,select;
 	int dialogo = 0, fragmento = 0;
-	//Introdução do primeiro dia
+	//IntroduÃ§Ã£o do primeiro dia
 	if(dg->dia == 1)
 	{
 		hora=1;
 		system("cls");
-		printf(CIANO "[~] Imperador Anarok te exilou para as terras indesejadas. Explore os ambientes para coletar recursos e sobreviva enquanto cuida do seu dragão filhote. [~]\n");
+		printf(CIANO "[~] Imperador Anarok te exilou para as terras indesejadas. Explore os ambientes para coletar recursos e sobreviva enquanto cuida do seu dragÃ£o filhote. [~]\n");
 		skip();
-		printf(MAGENTA "[@] Bártira: Posso estar ficando louca... Mas vi uma estrela cadente cair naquelas montanhas... [@]\n\n" RESET);
-		printf(VERDE "[!] MISSÃO NOVA RECEBIDA: Achar a estrela cadente: Vá para as Montanhas traiçoeiras [!]\n\n" RESET);
+		printf(MAGENTA "[@] BÃ¡rtira: Posso estar ficando louca... Mas vi uma estrela cadente cair naquelas montanhas... [@]\n\n" RESET);
+		printf(VERDE "[!] MISSÃƒO NOVA RECEBIDA: Achar a estrela cadente: VÃ¡ para as Montanhas traiÃ§oeiras [!]\n\n" RESET);
 		dg->missao = 1;
 		skip();
 	}
@@ -2411,111 +2411,111 @@ void Game (struct Dragon *dg,struct Guardian *gd)
 		combate(dg,gd);
 		recompensa(dg,gd);
 		
-		//Ao chegar no ponto da Missão I
+		//Ao chegar no ponto da MissÃ£o I
 		if(dg->local_codigo == 2 && dg->missao == 1)
 		{
 			system("cls");
-			printf(MAGENTA "[@] BARTIRA: Que escalada hein, %s! Estou morta de cansada... Queria tanto que você fosse adulto para me carregar voando... [@]\n",dg->nome);
+			printf(MAGENTA "[@] BARTIRA: Que escalada hein, %s! Estou morta de cansada... Queria tanto que vocÃª fosse adulto para me carregar voando... [@]\n",dg->nome);
 			skip();
 			system("cls");
 			printf(VERDE "[@] %s: Rrrr... [@]\n",dg->nome);
 			skip();
 			system("cls");
-			printf(MAGENTA "[@] BARTIRA: Ei! Que barulho é esse? Acho que está vindo dessa cratera. [@]\n");
+			printf(MAGENTA "[@] BARTIRA: Ei! Que barulho Ã© esse? Acho que estÃ¡ vindo dessa cratera. [@]\n");
 			skip();
 			system("cls");
 			printf(CIANO "[~] Ao checar o barulho na cratera, Bartira acha uma criatura deveras estranha... Tinha pelos vermelhos e grandes pernas. [~]\n");
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] ???: Estrela cadente? Sei que sou incrível, mas essa foi uma comparação deveras incomum... [@]\n");
+			printf(VERMELHO "[@] ???: Estrela cadente? Sei que sou incrÃ­vel, mas essa foi uma comparaÃ§Ã£o deveras incomum... [@]\n");
 			skip();
 			system("cls");
-			printf(CIANO "[~] Bartira aponta sua espada em direção a criatura, com uma postura ofensiva e desconfiada [~]\n");
+			printf(CIANO "[~] Bartira aponta sua espada em direÃ§Ã£o a criatura, com uma postura ofensiva e desconfiada [~]\n");
 			skip();
 			system("cls");
-			printf(MAGENTA "[@] BARTIRA: Afinal, que tipo de monstro é você? Foi você que caiu do céu? [@]\n");
+			printf(MAGENTA "[@] BARTIRA: Afinal, que tipo de monstro Ã© vocÃª? Foi vocÃª que caiu do cÃ©u? [@]\n");
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] ???: Que decadência... De um rico, famoso e lindo, para um 'monstro' sendo subjulgado por um instrumento métalico arcaico... [@]\n");
+			printf(VERMELHO "[@] ???: Que decadÃªncia... De um rico, famoso e lindo, para um 'monstro' sendo subjulgado por um instrumento mÃ©talico arcaico... [@]\n");
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] ???: Permita me apresentar, ser primitivo... Me chamo Parag, o Mercador Espacial. Visito planeta em planeta para vender minhas bugigangas, por um preço altíssimo. [@]\n");
+			printf(VERMELHO "[@] ???: Permita me apresentar, ser primitivo... Me chamo Parag, o Mercador Espacial. Visito planeta em planeta para vender minhas bugigangas, por um preÃ§o altÃ­ssimo. [@]\n");
 			skip();
 			system("cls");
-			printf(CIANO "[~] Um pouco mais atrás, Bartira vê uma espécie de 'cachorro' com um olho e duas bocas. Parecia está urinando na bolsa do mercador. [~]\n");
+			printf(CIANO "[~] Um pouco mais atrÃ¡s, Bartira vÃª uma espÃ©cie de 'cachorro' com um olho e duas bocas. Parecia estÃ¡ urinando na bolsa do mercador. [~]\n");
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] Parag: AÇU! O QUE PENSA QUE ESTA FAZENDO! VAI ACABAR DESTRUINDO MINHA MERCADORIA! [@]\n");
+			printf(VERMELHO "[@] Parag: AÃ‡U! O QUE PENSA QUE ESTA FAZENDO! VAI ACABAR DESTRUINDO MINHA MERCADORIA! [@]\n");
 			skip();
 			system("cls");
-			printf(MAGENTA "[@] BARTIRA: Deixe-me advinhar, deve ser seu fiel escudeiro na qual você divide o mesmo e único neurônio? [@]\n");
+			printf(MAGENTA "[@] BARTIRA: Deixe-me advinhar, deve ser seu fiel escudeiro na qual vocÃª divide o mesmo e Ãºnico neurÃ´nio? [@]\n");
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] Parag: Um pouco mais de respeito, espécie da era barroca! Este é um alienigena de altíssima perícia, capaz de rastrear objetos mágicos de alto valor. [@]\n");
+			printf(VERMELHO "[@] Parag: Um pouco mais de respeito, espÃ©cie da era barroca! Este Ã© um alienigena de altÃ­ssima perÃ­cia, capaz de rastrear objetos mÃ¡gicos de alto valor. [@]\n");
 			skip();
 			system("cls");
-			printf(MAGENTA "[@] BARTIRA: Não se ofenda, Parag. Também tenho um grande companheiro... Ele se chama %s! [@]\n",dg->nome);
+			printf(MAGENTA "[@] BARTIRA: NÃ£o se ofenda, Parag. TambÃ©m tenho um grande companheiro... Ele se chama %s! [@]\n",dg->nome);
 			skip();
 			system("cls");
 			printf(VERDE "[@] %s: Krrrk! [@]\n",dg->nome);
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] Parag: Vejo que também tens um excepcional ser mítico... [@]\n");
+			printf(VERMELHO "[@] Parag: Vejo que tambÃ©m tens um excepcional ser mÃ­tico... [@]\n");
 			skip();
 			system("cls");
-			printf(CIANO "[~] Parag fica um pouco em silêncio, como se estivesse avaliando e refletindo profundamente. [~]\n");
+			printf(CIANO "[~] Parag fica um pouco em silÃªncio, como se estivesse avaliando e refletindo profundamente. [~]\n");
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] Parag: Já me decidi, ser troglodita... Você me será útil. [@]\n");
+			printf(VERMELHO "[@] Parag: JÃ¡ me decidi, ser troglodita... VocÃª me serÃ¡ Ãºtil. [@]\n");
 			skip();
 			system("cls");
-			printf(MAGENTA "[@] BARTIRA: Do que é que você está falando? E pare de me chamar dessas coisas... Meu nome é Bartira! A guardiã do último Dragão! A quem vai derrotar Anarok e seu exército maléfico! [@]\n",dg->nome);
+			printf(MAGENTA "[@] BARTIRA: Do que Ã© que vocÃª estÃ¡ falando? E pare de me chamar dessas coisas... Meu nome Ã© Bartira! A guardiÃ£ do Ãºltimo DragÃ£o! A quem vai derrotar Anarok e seu exÃ©rcito malÃ©fico! [@]\n",dg->nome);
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] Parag: Ah! Perfeito, já temos até uma moeda de troca... [@]\n");
+			printf(VERMELHO "[@] Parag: Ah! Perfeito, jÃ¡ temos atÃ© uma moeda de troca... [@]\n");
 			skip();
 			system("cls");
-			printf(MAGENTA "[@] BARTIRA: Você está me estressando perna-de-pau! Fala logo o que você quer! [@]\n",dg->nome);
+			printf(MAGENTA "[@] BARTIRA: VocÃª estÃ¡ me estressando perna-de-pau! Fala logo o que vocÃª quer! [@]\n",dg->nome);
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] Parag: Açu me revelou os locais exatos de 3 fragmentos mágicos que se escondem nesse mundo. Eles possuem um valor grande para meus negócios... [@]\n");
+			printf(VERMELHO "[@] Parag: AÃ§u me revelou os locais exatos de 3 fragmentos mÃ¡gicos que se escondem nesse mundo. Eles possuem um valor grande para meus negÃ³cios... [@]\n");
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] Parag: Apesar de ser uma criatura superior e intelectual, não possuo nem um pouco de bravura e nem de força, diferente do que você e seu dragão demonstram... [@]\n");
+			printf(VERMELHO "[@] Parag: Apesar de ser uma criatura superior e intelectual, nÃ£o possuo nem um pouco de bravura e nem de forÃ§a, diferente do que vocÃª e seu dragÃ£o demonstram... [@]\n");
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] Parag: Se me trouxer esses 3 fragmentos, lhe darei a localização exata do portal para o castelo de Anarok. [@]\n");
+			printf(VERMELHO "[@] Parag: Se me trouxer esses 3 fragmentos, lhe darei a localizaÃ§Ã£o exata do portal para o castelo de Anarok. [@]\n");
 			skip();
 			system("cls");
-			printf(MAGENTA "[@] BARTIRA: Então você conhece Anarok? [@]\n",dg->nome);
+			printf(MAGENTA "[@] BARTIRA: EntÃ£o vocÃª conhece Anarok? [@]\n",dg->nome);
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] Parag: Oh, minha cara! Sou um homem de negócios... A pergunta certa seria quem eu não conheço... [@]\n");
+			printf(VERMELHO "[@] Parag: Oh, minha cara! Sou um homem de negÃ³cios... A pergunta certa seria quem eu nÃ£o conheÃ§o... [@]\n");
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] Parag: Cheguei a vender algumas coisas para ele, mas não faço amizades, apenas me posiciono quando o assunto é me favorecer, claro... [@]\n");
+			printf(VERMELHO "[@] Parag: Cheguei a vender algumas coisas para ele, mas nÃ£o faÃ§o amizades, apenas me posiciono quando o assunto Ã© me favorecer, claro... [@]\n");
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] Parag: Então, negócio fechado? [@]\n");
+			printf(VERMELHO "[@] Parag: EntÃ£o, negÃ³cio fechado? [@]\n");
 			skip();
 			system("cls");
-			printf(MAGENTA "[@] BARTIRA: Fui exilada para essas terras, então não tenho muita escolha... Estou perdida e preciso de uma orientação. [@]\n",dg->nome);
+			printf(MAGENTA "[@] BARTIRA: Fui exilada para essas terras, entÃ£o nÃ£o tenho muita escolha... Estou perdida e preciso de uma orientaÃ§Ã£o. [@]\n",dg->nome);
 			skip();
 			system("cls");
 			printf(MAGENTA "[@] BARTIRA: Trato feito, Parag. [@]\n",dg->nome);
 			skip();
 			system("cls");
-			printf(VERDE "[!] MISSÃO NOVA RECEBIDA: Coletar todos os 3 fragmentos mágicos [!]\n\n" RESET);
+			printf(VERDE "[!] MISSÃƒO NOVA RECEBIDA: Coletar todos os 3 fragmentos mÃ¡gicos [!]\n\n" RESET);
 			dg->missao = 2;
 			salvar(dg,gd);
 			skip();
 		}
 		
-		//Ao chegar na masmorra da Planície do Sol Nascente
+		//Ao chegar na masmorra da PlanÃ­cie do Sol Nascente
 		else if(dg->local_codigo == 1 && dg->missao == 2 && dg->item_missao[0] == 0)
 		{
 			system("cls");
-			printf(CIANO "[~] Gostaria de entrar na masmorra para procurar pelo fragmento? [~]\n" VERMELHO "(ATENÇÃO: LOCAL DE ALTO RISCO. MULTIPLOS INIMIGOS. ENTRE APENAS SE ESTIVER REALMENTE PREPARADO.)\n\n" RESET);
+			printf(CIANO "[~] Gostaria de entrar na masmorra para procurar pelo fragmento? [~]\n" VERMELHO "(ATENÃ‡ÃƒO: LOCAL DE ALTO RISCO. MULTIPLOS INIMIGOS. ENTRE APENAS SE ESTIVER REALMENTE PREPARADO.)\n\n" RESET);
 			printf(AMARELO"1. Entrar na masmorra\n");
 			printf("2. Ir embora"RESET);
 			select = getch();
@@ -2527,7 +2527,7 @@ void Game (struct Dragon *dg,struct Guardian *gd)
 		else if(dg->local_codigo == 3 && dg->missao == 2 && dg->item_missao[1] == 0)
 		{
 			system("cls");
-			printf(CIANO "[~]Gostaria de entrar na masmorra para procurar pelo fragmento? [~]\n" VERMELHO "(ATENÇÃO: LOCAL DE ALTO RISCO. MULTIPLOS INIMIGOS. ENTRE APENAS SE ESTIVER REALMENTE PREPARADO.)\n\n" RESET);
+			printf(CIANO "[~]Gostaria de entrar na masmorra para procurar pelo fragmento? [~]\n" VERMELHO "(ATENÃ‡ÃƒO: LOCAL DE ALTO RISCO. MULTIPLOS INIMIGOS. ENTRE APENAS SE ESTIVER REALMENTE PREPARADO.)\n\n" RESET);
 			printf(AMARELO"1. Entrar na masmorra\n");
 			printf("2. Ir embora"RESET);
 			select = getch();
@@ -2535,11 +2535,11 @@ void Game (struct Dragon *dg,struct Guardian *gd)
 			dg->item_missao[1] = 1;
 		}
 		
-		//Ao chegar na masmorra da Baía da Caveira
+		//Ao chegar na masmorra da BaÃ­a da Caveira
 		else if(dg->local_codigo == 4 && dg->missao == 2 && dg->item_missao[2] == 0)
 		{
 			system("cls");
-			printf(CIANO "[~] Gostaria de entrar na masmorra para procurar pelo fragmento? [~]\n" VERMELHO "(ATENÇÃO: LOCAL DE ALTO RISCO. MULTIPLOS INIMIGOS. ENTRE APENAS SE ESTIVER REALMENTE PREPARADO.)\n\n" RESET);
+			printf(CIANO "[~] Gostaria de entrar na masmorra para procurar pelo fragmento? [~]\n" VERMELHO "(ATENÃ‡ÃƒO: LOCAL DE ALTO RISCO. MULTIPLOS INIMIGOS. ENTRE APENAS SE ESTIVER REALMENTE PREPARADO.)\n\n" RESET);
 			printf(AMARELO"1. Entrar na masmorra\n");
 			printf("2. Ir embora"RESET);
 			select = getch();
@@ -2554,7 +2554,7 @@ void Game (struct Dragon *dg,struct Guardian *gd)
 			dg->missao = 21;
 			salvar(dg,gd);
 			system("cls");
-			printf(MAGENTA "[@] BARTIRA: Perfeito! Consegui todos os fragmentos, agora preciso voltar para Parag nas montanhas traiçoeiras. [@]" RESET);
+			printf(MAGENTA "[@] BARTIRA: Perfeito! Consegui todos os fragmentos, agora preciso voltar para Parag nas montanhas traiÃ§oeiras. [@]" RESET);
 			skip();
 		}
 		
@@ -2571,56 +2571,56 @@ void Game (struct Dragon *dg,struct Guardian *gd)
 				}
 			}
 			system("cls");
-			printf(MAGENTA "[@] BARTIRA: Aqui está, Parag. [@]" RESET);
+			printf(MAGENTA "[@] BARTIRA: Aqui estÃ¡, Parag. [@]" RESET);
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] PARAG: Incrível! Você realmente conseguiu! Fascinante! [@]" RESET);
+			printf(VERMELHO "[@] PARAG: IncrÃ­vel! VocÃª realmente conseguiu! Fascinante! [@]" RESET);
 			skip();
 			system("cls");
-			printf(MAGENTA "[@] BARTIRA: Deixe de enrolação Parag. Agora cumpra sua parte do acordo. [@]" RESET);
+			printf(MAGENTA "[@] BARTIRA: Deixe de enrolaÃ§Ã£o Parag. Agora cumpra sua parte do acordo. [@]" RESET);
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] PARAG: Sou uma criatura interesseira? Talvez. Odiada? Bastante. Mas sou honesto, não se preocupe. [@]" RESET);
+			printf(VERMELHO "[@] PARAG: Sou uma criatura interesseira? Talvez. Odiada? Bastante. Mas sou honesto, nÃ£o se preocupe. [@]" RESET);
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] PARAG: No final do desfiladeiro da Baía da Caveira, lá está o portal que te leva direto para o castelo, mas cuidado... [@]" RESET);
+			printf(VERMELHO "[@] PARAG: No final do desfiladeiro da BaÃ­a da Caveira, lÃ¡ estÃ¡ o portal que te leva direto para o castelo, mas cuidado... [@]" RESET);
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] PARAG: Um rapaz bem grande vigia esse local dia e noite... E lá você saberá o porquê desse local se chamar de 'Baía da Caveira'. [@]" RESET);
+			printf(VERMELHO "[@] PARAG: Um rapaz bem grande vigia esse local dia e noite... E lÃ¡ vocÃª saberÃ¡ o porquÃª desse local se chamar de 'BaÃ­a da Caveira'. [@]" RESET);
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] PARAG: Mas como você é dessas que não tem muito amor a vida, vá em frente, só não acho que vai muito longe... Sem querer gorar. [@]" RESET);
+			printf(VERMELHO "[@] PARAG: Mas como vocÃª Ã© dessas que nÃ£o tem muito amor a vida, vÃ¡ em frente, sÃ³ nÃ£o acho que vai muito longe... Sem querer gorar. [@]" RESET);
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] PARAG: Açu mais uma vez vai marcar a localização exata no seu mapa, já que o portal é mágico, obviamente. [@]" RESET);
+			printf(VERMELHO "[@] PARAG: AÃ§u mais uma vez vai marcar a localizaÃ§Ã£o exata no seu mapa, jÃ¡ que o portal Ã© mÃ¡gico, obviamente. [@]" RESET);
 			skip();
 			system("cls");
-			printf(CIANO "[~] Açu está de cócoras encostado a parede prestes a fazer suas necessidades, quando escuta seu dono chamando seu nome, e automaticamente levanta suas seis orelhas. [~]" RESET);
+			printf(CIANO "[~] AÃ§u estÃ¡ de cÃ³coras encostado a parede prestes a fazer suas necessidades, quando escuta seu dono chamando seu nome, e automaticamente levanta suas seis orelhas. [~]" RESET);
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] PARAG: É... Ele fará isso, assim que terminar o que começou... [@]" RESET);
+			printf(VERMELHO "[@] PARAG: Ã‰... Ele farÃ¡ isso, assim que terminar o que comeÃ§ou... [@]" RESET);
 			skip();
 			system("cls");
 			printf(CIANO "[~] Passam-se algumas horas. Parag arruma suas coisas e se despede de Bartira [~]" RESET);
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] PARAG: Bom, foi um prazer te conhecer, Bartoloméia. Mas agora com os fragmentos preciso partir para vender o mais rápido possível... [@]" RESET);
+			printf(VERMELHO "[@] PARAG: Bom, foi um prazer te conhecer, BartolomÃ©ia. Mas agora com os fragmentos preciso partir para vender o mais rÃ¡pido possÃ­vel... [@]" RESET);
 			skip();
 			system("cls");
-			printf(MAGENTA "[@] BARTIRA: Bartoloméia? Ah, enfim... [@]" RESET);
+			printf(MAGENTA "[@] BARTIRA: BartolomÃ©ia? Ah, enfim... [@]" RESET);
 			skip();
 			system("cls");
-			printf(VERMELHO "[@] PARAG: Ainda voltarei para te recompensar melhor... Assim que tiver algum tempo... Recomendo não se iludir tanto, pois eu nunca tenho tempo. Adeus! [@]" RESET);
+			printf(VERMELHO "[@] PARAG: Ainda voltarei para te recompensar melhor... Assim que tiver algum tempo... Recomendo nÃ£o se iludir tanto, pois eu nunca tenho tempo. Adeus! [@]" RESET);
 			skip();
 			system("cls");
-			printf(CIANO "[~] Em um súbito impulso luminoso, Açu se transforma em uma luz laranja que envolve Parag, e dispara em direção ao céu, sumindo diante dos seus olhos. [~]" RESET);
+			printf(CIANO "[~] Em um sÃºbito impulso luminoso, AÃ§u se transforma em uma luz laranja que envolve Parag, e dispara em direÃ§Ã£o ao cÃ©u, sumindo diante dos seus olhos. [~]" RESET);
 			skip();
 			system("cls");
-			printf(MAGENTA "[@] BARTIRA: Bem, acho que de 'Troglodita' para 'Bartoloméia' já é uma evolução... Quem sabe possamos ser bons amigos no futuro. [@]" RESET);
+			printf(MAGENTA "[@] BARTIRA: Bem, acho que de 'Troglodita' para 'BartolomÃ©ia' jÃ¡ Ã© uma evoluÃ§Ã£o... Quem sabe possamos ser bons amigos no futuro. [@]" RESET);
 			skip();
 			salvar(dg,gd);
 			system("cls");
-			printf(VERDE "[!] MISSÃO NOVA RECEBIDA: Entrar no Portal para o Castelo de Anarok [!]\n\n" RESET);
+			printf(VERDE "[!] MISSÃƒO NOVA RECEBIDA: Entrar no Portal para o Castelo de Anarok [!]\n\n" RESET);
 			dg->missao = 3;
 			printf(VERDE "[!] %d [!]\n\n" RESET,dg->missao);
 			printf(VERDE "[!] %d [!]\n\n" RESET,dg->local_codigo);
@@ -2632,40 +2632,40 @@ void Game (struct Dragon *dg,struct Guardian *gd)
 		//Ao entrar no desfiladeiro para o portal (FINAL)
 		if(dg->local_codigo == 4 && dg->missao == 3 && dg->item_missao[4] == 0)
 		{
-			printf(VERMELHO "~> Bem no final do desfiladeiro, você vê uma gigantesca criatura esquelética. As placas a metros de distância denunciam: 'NÃO SE APROXIME! O GUARDIÃO CAVEIRA MATA TODOS QUE OUSAM SE APROXIMAR.' Deseja se aproximar?" RESET);
-			printf(AMARELO "\n\n1. Sim\n2. Ainda não...\n" RESET);
+			printf(VERMELHO "~> Bem no final do desfiladeiro, vocÃª vÃª uma gigantesca criatura esquelÃ©tica. As placas a metros de distÃ¢ncia denunciam: 'NÃƒO SE APROXIME! O GUARDIÃƒO CAVEIRA MATA TODOS QUE OUSAM SE APROXIMAR.' Deseja se aproximar?" RESET);
+			printf(AMARELO "\n\n1. Sim\n2. Ainda nÃ£o...\n" RESET);
 			select = getch();
 			if (select == '1') boss(dg,gd);
 			dg->item_missao[4] = 1;
 			system("cls");
-			printf(CIANO "{~} O Gigante esquelético desmorona na frente dos seus olhos, dando passagem para o portal. {~}\n\n" RESET);
+			printf(CIANO "{~} O Gigante esquelÃ©tico desmorona na frente dos seus olhos, dando passagem para o portal. {~}\n\n" RESET);
 			skip();
 			system("cls");
-			printf(CIANO "{~} Ao atravessar o portal, você encontra um acampamento com uma bandeira conhecida. Você retornou ao seu clã. {~}\n\n" RESET);
+			printf(CIANO "{~} Ao atravessar o portal, vocÃª encontra um acampamento com uma bandeira conhecida. VocÃª retornou ao seu clÃ£. {~}\n\n" RESET);
 			skip();
 			system("cls");
-			printf(CIANO "{@} BARTIRA: Não posso acreditar... É o meu povo... E eles resistem como nunca... [@]\n\n" RESET);
+			printf(CIANO "{@} BARTIRA: NÃ£o posso acreditar... Ã‰ o meu povo... E eles resistem como nunca... [@]\n\n" RESET);
 			skip();
 			system("cls");
-			printf(CIANO "{~} Após a ditadura do imperador Anarok, pequenas e numéricas bases de resistência foram espalhadas ao redor do castelo. {~}\n\n" RESET);
+			printf(CIANO "{~} ApÃ³s a ditadura do imperador Anarok, pequenas e numÃ©ricas bases de resistÃªncia foram espalhadas ao redor do castelo. {~}\n\n" RESET);
 			skip();
 			system("cls");
-			printf(CIANO "{~} Todos eles estavam te esperando. A exilada prometida. A que trará esperança com as chamas dracônicas... {~}\n\n" RESET);
+			printf(CIANO "{~} Todos eles estavam te esperando. A exilada prometida. A que trarÃ¡ esperanÃ§a com as chamas dracÃ´nicas... {~}\n\n" RESET);
 			skip();
 			system("cls");
-			printf(CIANO "{~} A Guardiã do Dragão. {~}\n\n" RESET);
+			printf(CIANO "{~} A GuardiÃ£ do DragÃ£o. {~}\n\n" RESET);
 			skip();
 			system("cls");
 			printf(CIANO "{~} Criado por: Jean Marota da Silva {~}\n\n" RESET,dg->dia);
 			skip();
 			system("cls");
-			printf(CIANO "{~} PARABÉNS! VOCÊ CONCLUIU A VERSÃO DEMO EM %d DIAS! {~}\n\n" RESET,dg->dia);
+			printf(CIANO "{~} PARABÃ‰NS! VOCÃŠ CONCLUIU A VERSÃƒO DEMO EM %d DIAS! {~}\n\n" RESET,dg->dia);
 			exit(0);
 		}
 	}
 }
 
-//18- Introdução
+//18- IntroduÃ§Ã£o
 void Intro(struct Dragon *dg,struct Guardian *gd) 
 {
 	setlocale(LC_ALL, "Portuguese_Brazil");
@@ -2673,15 +2673,15 @@ void Intro(struct Dragon *dg,struct Guardian *gd)
     char temp[100];
     system("cls");
     
-    //Introdução do capítulo
-    printf(CIANO "[~] Você é Bartira, a guardiã do último dragão. Proteja-o  \n");
-	printf(CIANO "contra as forças maléficas de Anarok em uma terra infestada \n");
+    //IntroduÃ§Ã£o do capÃ­tulo
+    printf(CIANO "[~] VocÃª Ã© Bartira, a guardiÃ£ do Ãºltimo dragÃ£o. Proteja-o  \n");
+	printf(CIANO "contra as forÃ§as malÃ©ficas de Anarok em uma terra infestada \n");
 	printf(CIANO "pelo mal. [~]\n");
     skip();
-    printf(CIANO "[~] Seu dragão ainda é um filhote. Que nome você gostaria de dar a ele? [~]\n\n" RESET);
+    printf(CIANO "[~] Seu dragÃ£o ainda Ã© um filhote. Que nome vocÃª gostaria de dar a ele? [~]\n\n" RESET);
 	printf(AMARELO "Nome: " RESET);
 	
-	//Lê o nome inserido pelo usuário na variavel temporaria, aloca a memória e atribui o valor do temp ao dg->nome
+	//LÃª o nome inserido pelo usuÃ¡rio na variavel temporaria, aloca a memÃ³ria e atribui o valor do temp ao dg->nome
 	scanf(" %[^\n]", temp);
 	for (i = 0; temp[i] != '\0'; i++) 
 	{
@@ -2691,7 +2691,7 @@ void Intro(struct Dragon *dg,struct Guardian *gd)
 	strcpy(dg->nome, temp);
 	
 	
-	//Definindo valores iniciais para a ficha do dragão
+	//Definindo valores iniciais para a ficha do dragÃ£o
 	strcpy(dg->local,"NULL");
 	dg->local_codigo = 1;
 	dg->missao = 1;
@@ -2707,7 +2707,7 @@ void Intro(struct Dragon *dg,struct Guardian *gd)
 	dg->integridade_filhote = 0;   
 	dg->afinidade = 3;
 	
-	//Definindo valores iniciais para a ficha da guardiã
+	//Definindo valores iniciais para a ficha da guardiÃ£
 	gd->vida = 30;
 	gd->vida_max = 30;
 	gd->flechas= 0;
@@ -2722,7 +2722,7 @@ void Intro(struct Dragon *dg,struct Guardian *gd)
 	gd->mochila[8]= 0;
 	gd->mochila[9]= 0;
 	
-	//Primeiro salvamento do capitulo no arquivo do usuário
+	//Primeiro salvamento do capitulo no arquivo do usuÃ¡rio
 	
 	salvar(dg,gd); 
 	
@@ -2743,9 +2743,9 @@ void Menu(struct Dragon *dg,struct Guardian *gd)
     	system("cls");
 	    printf("\n\n");
 	    printf(CIANO "+----------------------------------------------+\n");
-	    printf("¦                                              ¦\n");
-	    printf("¦      " MAGENTA "  D R A G O N   G U A R D I A N   " CIANO "      ¦\n");
-	    printf("¦                                              ¦\n");
+	    printf("Â¦                                              Â¦\n");
+	    printf("Â¦      " MAGENTA "  D R A G O N   G U A R D I A N   " CIANO "      Â¦\n");
+	    printf("Â¦                                              Â¦\n");
 	    printf("+----------------------------------------------+\n" RESET);
 	    printf("\n");
 	
@@ -2761,7 +2761,7 @@ void Menu(struct Dragon *dg,struct Guardian *gd)
 	    		break;
 	    	case '2':
 	    		system("cls");
-	    		printf("Qual o nome do seu dragão?\n\nNome: ");
+	    		printf("Qual o nome do seu dragÃ£o?\n\nNome: ");
 	    		scanf(" %[^\n]",nome_dragon);
 	    		getchar();
 	    		for (i = 0; nome_dragon[i] != '\0'; i++) 
@@ -2783,10 +2783,10 @@ void Menu(struct Dragon *dg,struct Guardian *gd)
 	    		printf(AMARELO "[~] Explore os ambientes e colete recursos. Cada local te recompensa com um item diferente." RESET);
 	    		skip();
 	    		system("cls");
-	    		printf(AMARELO "[~] Cuide do seu dragão. Sua afinidade decide o quão obediente ele é a você." RESET);
+	    		printf(AMARELO "[~] Cuide do seu dragÃ£o. Sua afinidade decide o quÃ£o obediente ele Ã© a vocÃª." RESET);
 	    		skip();
 	    		system("cls");
-	    		printf(AMARELO "[~] Para aumentar a afinidade, deixe os índices de integridade e saciez sempre em 3." RESET);
+	    		printf(AMARELO "[~] Para aumentar a afinidade, deixe os Ã­ndices de integridade e saciez sempre em 3." RESET);
 	    		skip();
 	    		system("cls");
 	    		printf(AMARELO "[~] Saciez aumenta alimentando ele com bezerros, integridade com a vida acima de 50% ao final de cada dia." RESET);
@@ -2795,7 +2795,7 @@ void Menu(struct Dragon *dg,struct Guardian *gd)
 	    		printf(AMARELO "[~] Passar de um lugar para outro consome tempo (1~4 horas)." RESET);
 	    		skip();
 	    		system("cls");
-	    		printf(AMARELO "[~] Faça os objetivos, colete recursos, poções e se prepare para as masmorras!" RESET);
+	    		printf(AMARELO "[~] FaÃ§a os objetivos, colete recursos, poÃ§Ãµes e se prepare para as masmorras!" RESET);
 	    		skip();
 	    		break;
 	    	case '0':
@@ -2812,7 +2812,7 @@ int main()
 	struct Dragon dg = {0};   //Zera a struct dg
 	struct Guardian gd = {0}; //Zera a struct gd
 	Menu(&dg,&gd);
-    if (dg.nome != NULL) //Apenas libera a memória de dg.nome se ele for inicializado
+    if (dg.nome != NULL) //Apenas libera a memÃ³ria de dg.nome se ele for inicializado
 	{
 		free(dg.nome);	
 	}
